@@ -7,21 +7,21 @@ import { getGalleryImages } from "@/lib/actions/gallery";
 import GalleryPageClient from "./GalleryPageClient";
 
 export const metadata: Metadata = {
-  title: "Galeri | Mareşal Mühendislik",
+  title: "Galeri",
   description:
     "Havacılık, savunma ve metal işleme projelerimizden seçme görüntüler. CNC üretim, kalite kontrol ve tamamlanan referans projelerimiz.",
   openGraph: {
     title: "Galeri | Mareşal",
-    description: "Üretim süreçlerimiz ve projelerimizden görüntüler.",
+    description: "Alüminyum ürünlerimiz, kesim, mühendislik ve geri dönüşüm süreçlerimizden görüntüler.",
     type: "website",
   },
 };
 
 const STATS = [
-  { value: "200+", label: "Tamamlanan Proje" },
-  { value: "5", label: "Uzmanlık Alanı" },
-  { value: "6+", label: "Yıllık Deneyim" },
-  { value: "%100", label: "Kalite Odaklı" },
+  { value: "4", label: "İş Kolu" },
+  { value: "7", label: "Alaşım Türü" },
+  { value: "Ø 500", label: "mm'ye Kadar Çubuk" },
+  { value: "3.1", label: "EN 10204 Sertifika" },
 ];
 
 export default async function GalleryPage() {
@@ -43,7 +43,7 @@ export default async function GalleryPage() {
       <section className="gp-hero">
         <div className="gp-hero__bg-wrap">
           <Image
-            src="https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1920&q=85"
+            src="https://images.pexels.com/photos/1381938/pexels-photo-1381938.jpeg?auto=compress&cs=tinysrgb&w=1920"
             alt=""
             fill
             priority
@@ -109,11 +109,11 @@ export default async function GalleryPage() {
         .gp-hero__bg-wrap{position:absolute;inset:0;overflow:hidden}
         .gp-hero__bg-img{object-fit:cover;animation:gpBgZoom 12s ease-out forwards}
         @keyframes gpBgZoom{from{transform:scale(1.08)}to{transform:scale(1)}}
-        .gp-hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,18,.35) 0%,rgba(8,12,18,.25) 30%,rgba(8,12,18,.65) 65%,rgba(8,12,18,.97) 100%)}
+        .gp-hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,16,29,.35) 0%,rgba(7,16,29,.25) 30%,rgba(7,16,29,.65) 65%,rgba(7,16,29,.97) 100%)}
         .gp-hero__content{position:relative;z-index:2;padding:0 3rem 4.5rem;max-width:780px;animation:fadeInUp .8s .1s var(--ease) both}
         .gp-hero__breadcrumb{display:flex;align-items:center;gap:.45rem;font-size:.78rem;color:var(--color-text-dim);margin-bottom:1.5rem}
         .gp-hero__breadcrumb a{color:var(--color-text-muted);transition:color .2s}.gp-hero__breadcrumb a:hover{color:var(--color-accent)}
-        .gp-hero__label{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--color-accent);padding:.32rem .9rem;border:1px solid rgba(201,162,39,.3);border-radius:999px;background:rgba(201,162,39,.08);backdrop-filter:blur(8px);margin-bottom:1.25rem}
+        .gp-hero__label{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--color-accent);padding:.32rem .9rem;border:1px solid rgba(110,168,230,.3);border-radius:999px;background:rgba(110,168,230,.08);backdrop-filter:blur(8px);margin-bottom:1.25rem}
         .gp-hero__title{font-family:var(--font-display);font-size:clamp(2.4rem,6vw,4.2rem);font-weight:700;line-height:1.08;color:var(--color-text);letter-spacing:-.03em;margin:0 0 1rem}
         .gp-hero__title span{display:block}
         .gp-hero__title--accent{color:var(--color-accent)}
@@ -134,8 +134,8 @@ export default async function GalleryPage() {
         .gp-cta__desc{color:var(--color-text-muted);margin:0 0 2.5rem;line-height:1.7;font-size:1.05rem}
         .gp-cta__btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
         .gp-cta__btn{display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.75rem;font-weight:600;font-size:1rem;border-radius:999px;text-decoration:none;transition:all .3s}
-        .gp-cta__btn--primary{background:var(--grad-accent);color:#080c12;border:none}
-        .gp-cta__btn--primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,162,39,.4)}
+        .gp-cta__btn--primary{background:var(--grad-accent);color:#07101d;border:none}
+        .gp-cta__btn--primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(110,168,230,.4)}
         .gp-cta__btn--outline{background:transparent;color:var(--color-text);border:1px solid var(--color-border)}
         .gp-cta__btn--outline:hover{border-color:var(--color-accent);color:var(--color-accent)}
         @media(max-width:500px){.gp-cta{padding:5rem 1.5rem}}

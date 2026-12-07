@@ -151,7 +151,7 @@ export default function GalleryPageClient({ images, categories }: GalleryPageCli
         .gp-gal__lead{font-size:1.05rem;color:var(--color-text-muted);max-width:520px;margin:0 auto;line-height:1.7}
         .gp-gal__filters{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.5rem}
         .gp-gal__filter{padding:.55rem 1.15rem;background:var(--color-surface);border:1px solid var(--color-border);color:var(--color-text-muted);font-size:.82rem;font-weight:500;border-radius:999px;cursor:pointer;transition:all .3s}
-        .gp-gal__filter:hover{color:var(--color-accent);border-color:rgba(201,162,39,.3);background:rgba(201,162,39,.06)}
+        .gp-gal__filter:hover{color:var(--color-accent);border-color:rgba(110,168,230,.3);background:rgba(110,168,230,.06)}
         .gp-gal__filter--active{background:var(--color-accent);color:var(--color-bg);border-color:var(--color-accent);font-weight:700}
         .gp-gal__meta{margin-bottom:1.5rem;text-align:center}
         .gp-gal__count{font-size:.82rem;color:var(--color-text-dim)}
@@ -159,9 +159,9 @@ export default function GalleryPageClient({ images, categories }: GalleryPageCli
         .gp-gal__item{position:relative;border:none;padding:0;border-radius:var(--radius-lg);overflow:hidden;cursor:pointer;background:var(--color-surface);aspect-ratio:4/3}
         .gp-gal__img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .5s;filter:brightness(.9)}
         .gp-gal__item:hover .gp-gal__img{transform:scale(1.05);filter:brightness(1)}
-        .gp-gal__overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(8,12,18,.85) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.4rem;opacity:0;transition:opacity .4s}
+        .gp-gal__overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(7,16,29,.85) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.4rem;opacity:0;transition:opacity .4s}
         .gp-gal__item:hover .gp-gal__overlay{opacity:1}
-        .gp-gal__badge{display:inline-block;width:fit-content;font-size:.65rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent);background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.3);padding:.2rem .65rem;border-radius:999px;margin-bottom:.5rem}
+        .gp-gal__badge{display:inline-block;width:fit-content;font-size:.65rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent);background:rgba(110,168,230,.12);border:1px solid rgba(110,168,230,.3);padding:.2rem .65rem;border-radius:999px;margin-bottom:.5rem}
         .gp-gal__title{font-size:.92rem;font-weight:500;color:var(--color-text);margin:0;line-height:1.35}
         @media(max-width:600px){.gp-gal__grid{grid-template-columns:1fr 1fr;gap:.85rem}}
 
@@ -171,7 +171,7 @@ export default function GalleryPageClient({ images, categories }: GalleryPageCli
         .gp-lb__close{position:absolute;top:-2.5rem;right:0;background:none;border:none;color:white;font-size:1.5rem;cursor:pointer;opacity:.7;transition:opacity .2s}
         .gp-lb__close:hover{opacity:1}
         .gp-lb__arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:50%;width:48px;height:48px;color:white;font-size:1.5rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
-        .gp-lb__arrow:hover{background:rgba(201,162,39,.3)}
+        .gp-lb__arrow:hover{background:rgba(110,168,230,.3)}
         .gp-lb__arrow--prev{left:-4rem}
         .gp-lb__arrow--next{right:-4rem}
         @media(max-width:768px){.gp-lb__arrow--prev{left:.5rem}.gp-lb__arrow--next{right:.5rem}}

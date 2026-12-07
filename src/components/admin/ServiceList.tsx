@@ -276,7 +276,7 @@ export default function ServiceList({
         .svc-list__add-btn:hover {
           background: var(--color-accent-lt);
           transform: translateY(-1px);
-          box-shadow: 0 4px 16px rgba(201,162,39,0.3);
+          box-shadow: 0 4px 16px rgba(110,168,230,0.3);
         }
 
         /* Search */
@@ -305,7 +305,7 @@ export default function ServiceList({
           transition: border-color 0.2s;
         }
         .svc-list__search-input::placeholder { color: var(--color-text-dim); }
-        .svc-list__search-input:focus { border-color: rgba(201,162,39,0.4); }
+        .svc-list__search-input:focus { border-color: rgba(110,168,230,0.4); }
 
         /* Table (desktop) */
         .svc-list__table-wrap {
@@ -364,7 +364,7 @@ export default function ServiceList({
           font-weight: 600;
           color: var(--color-accent);
           background: var(--color-accent-dim);
-          border: 1px solid rgba(201,162,39,0.2);
+          border: 1px solid rgba(110,168,230,0.2);
         }
         .svc-list__status {
           display: inline-flex;
@@ -404,7 +404,7 @@ export default function ServiceList({
           text-decoration: none;
           transition: border-color 0.15s, background 0.15s, color 0.15s;
         }
-        .svc-list__action-btn--edit:hover { border-color: rgba(201,162,39,0.3); background: var(--color-accent-dim); color: var(--color-accent); }
+        .svc-list__action-btn--edit:hover { border-color: rgba(110,168,230,0.3); background: var(--color-accent-dim); color: var(--color-accent); }
         .svc-list__action-btn--view:hover { border-color: rgba(59,130,246,0.3); background: rgba(59,130,246,0.1); color: #60a5fa; }
         .svc-list__action-btn--pres:hover { border-color: rgba(168,85,247,0.3); background: rgba(168,85,247,0.1); color: #c084fc; }
         .svc-list__action-btn--delete:hover { border-color: rgba(239,68,68,0.3); background: rgba(239,68,68,0.1); color: #f87171; }

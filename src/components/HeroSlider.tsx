@@ -1,47 +1,47 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
+import Link from "next/link";
+
+const PX = (id: number) =>
+  `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1920`;
 
 const SLIDES = [
   {
     id: 1,
-    image:
-      "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1920&q=90",
-    tag: "Uçak Mühendisliği",
-    title: "Mükemmellik",
-    titleAccent: "Metalle Buluşuyor",
+    image: PX(1381938),
+    tag: "Alüminyum Servis Merkezi",
+    title: "Savunma Sanayii İçin",
+    titleAccent: "Hassas Alüminyum",
     subtitle:
-      "6 yılı aşkın deneyim. Savunma, havacılık ve ağır sanayide sınır tanımayan hassasiyet. Alüminyum ve metallerle geleceği inşa ediyoruz.",
+      "Levha, çubuk, boru ve profilde sertifikalı stok. İstediğiniz ölçüde kesilmiş, EN 10204 3.1 belgeli ve izlenebilir teslimat.",
   },
   {
     id: 2,
-    image:
-      "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=90",
-    tag: "Metal İşleme",
-    title: "Hassasiyette",
-    titleAccent: "Sınır Yok",
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=1920&q=85",
+    tag: "Mühendislik",
+    title: "Fikirden",
+    titleAccent: "Üretime Mühendislik",
     subtitle:
-      "ISO 9001, 14001 ve 45001 uyumlu üretim. CNC tornalama, frezeleme ve yüzey işlemlerinde mikron toleranslarda güvenilir çözümler.",
+      "Makine mühendisliği altyapımızla malzeme seçimi, tasarım ve üretim süreçlerinde projelerinize teknik danışmanlık sağlıyoruz.",
   },
   {
     id: 3,
-    image:
-      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1920&q=90",
-    tag: "Savunma Sanayii",
-    title: "Güvenilir",
-    titleAccent: "Çözüm Ortağı",
+    image: PX(20423571),
+    tag: "Geri Dönüşüm",
+    title: "Metali",
+    titleAccent: "Ekonomiye Kazandırıyoruz",
     subtitle:
-      "Çelik, titanyum ve alüminyum alaşımlarında tasarımdan seri üretime kadar tam hizmet.",
+      "Alüminyum ve metal hurdanın toplanması, ayrıştırılması ve geri kazanımıyla sürdürülebilir üretime katkı.",
   },
   {
     id: 4,
-    image:
-      "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1920&q=90",
-    tag: "Kalite Kontrol",
-    title: "Her Projede",
-    titleAccent: "%100 Kalite",
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1920&q=85",
+    tag: "Yazılım",
+    title: "Endüstri İçin",
+    titleAccent: "Akıllı Yazılım",
     subtitle:
-      "CMM ölçüm, NDT testleri ve tam dokümantasyon ile uluslararası standartlarda üretim güvencesi.",
+      "Stok, sipariş ve üretim takibini dijitalleştiren, işletmenize özel yazılım çözümleri geliştiriyoruz.",
   },
 ];
 
@@ -203,6 +203,10 @@ export default function HeroSlider() {
               </span>
             </h1>
             <p className="hs__subtitle">{slide.subtitle}</p>
+            <div className="hs__ctas">
+              <Link href="/iletisim" className="hs__cta hs__cta--primary">Teklif Alın</Link>
+              <a href="/katalog/MARESAL_Urun_Katalogu.pdf" className="hs__cta" target="_blank" rel="noopener">Ürün Kataloğu (PDF)</a>
+            </div>
           </div>
         </div>
       </div>
@@ -315,10 +319,10 @@ export default function HeroSlider() {
           position: absolute;
           inset: 0;
           background: linear-gradient(180deg,
-            rgba(8,12,18,0.4) 0%,
-            rgba(8,12,18,0.3) 30%,
-            rgba(8,12,18,0.55) 70%,
-            rgba(8,12,18,0.8) 100%
+            rgba(7,16,29,0.4) 0%,
+            rgba(7,16,29,0.3) 30%,
+            rgba(7,16,29,0.55) 70%,
+            rgba(7,16,29,0.8) 100%
           );
         }
 
@@ -366,9 +370,9 @@ export default function HeroSlider() {
           text-transform: uppercase;
           color: var(--color-accent);
           padding: 0.38rem 1.1rem;
-          border: 1px solid rgba(201,162,39,0.3);
+          border: 1px solid rgba(110,168,230,0.3);
           border-radius: 999px;
-          background: rgba(201,162,39,0.08);
+          background: rgba(110,168,230,0.08);
           backdrop-filter: blur(8px);
           margin-bottom: 1.6rem;
           animation: hsContentIn 0.7s 0.15s var(--ease) both;
@@ -436,7 +440,7 @@ export default function HeroSlider() {
           z-index: 10;
           width: 50px; height: 50px;
           border-radius: 50%;
-          background: rgba(8,12,18,0.45);
+          background: rgba(7,16,29,0.45);
           backdrop-filter: blur(12px);
           border: 1px solid rgba(255,255,255,0.1);
           color: var(--color-text);
@@ -454,7 +458,7 @@ export default function HeroSlider() {
           background: var(--color-accent);
           border-color: var(--color-accent);
           color: var(--color-bg);
-          box-shadow: 0 0 24px rgba(201,162,39,0.4);
+          box-shadow: 0 0 24px rgba(110,168,230,0.4);
         }
 
         @media (max-width: 768px) {
@@ -473,7 +477,14 @@ export default function HeroSlider() {
           .hs__particle { animation: none; }
           .hs__tag, .hs__title-line, .hs__subtitle { animation-duration: 0.01ms; }
         }
-      `}</style>
+              .hs__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 2rem; }
+        .hs__cta { display: inline-flex; align-items: center; padding: 0.85rem 1.6rem; border-radius: 999px; font-size: 0.92rem; font-weight: 600;
+          border: 1px solid rgba(219,231,244,0.35); color: #e6eef8; background: rgba(7,16,29,0.35); backdrop-filter: blur(8px);
+          transition: transform .2s var(--ease), background .2s, border-color .2s; position: relative; z-index: 3; }
+        .hs__cta:hover { transform: translateY(-2px); border-color: rgba(219,231,244,0.7); }
+        .hs__cta--primary { background: linear-gradient(135deg, #8fbcea, #dbe7f4); color: #07101d; border-color: transparent; }
+        .hs__cta--primary:hover { box-shadow: 0 10px 30px rgba(110,168,230,0.35); }
+`}</style>
     </section>
   );
 }

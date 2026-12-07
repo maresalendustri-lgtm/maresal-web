@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BUSINESS } from "@/lib/business";
+import Logo from "@/components/Logo";
 
 const FOOTER_LINKS = [
   { href: "/", label: "Ana Sayfa" },
@@ -17,14 +18,13 @@ export default function Footer() {
     <footer className="ft">
       <div className="ft__inner">
         <div className="ft__brand">
-          <Link href="/" className="ft__logo">
-            Maresal
+          <Link href="/" className="ft__logo" aria-label="Mareşal Endüstri ana sayfa">
+            <Logo size={46} />
           </Link>
-          <div className="ft__logo-bar" />
-          <p className="ft__tagline">Uçak Mühendisliği &amp; Metal İşleme</p>
+          <p className="ft__tagline">{BUSINESS.lines.join(" · ")}</p>
           <p className="ft__desc">
-            Havacılık ve savunma sanayiinde yüksek hassasiyetli imalat çözümleri
-            sunan güvenilir ortağınız.
+            Savunma ve havacılık sanayii için sertifikalı alüminyum, hassas kesim,
+            mühendislik, geri dönüşüm ve yazılım çözümleri. Güçlü malzeme, güvenilir ortak.
           </p>
         </div>
 
@@ -59,9 +59,7 @@ export default function Footer() {
             <li>
               <span className="ft__contact-icon">⌖</span>
               <span className="ft__contact-text">
-                {BUSINESS.address.streetAddress
-                  ? `${BUSINESS.address.streetAddress}, ${BUSINESS.address.addressLocality}`
-                  : `${BUSINESS.address.addressLocality}, Türkiye`}
+                {BUSINESS.addressDisplay}
               </span>
             </li>
             {BUSINESS.googleMapsUrl && (
@@ -83,13 +81,13 @@ export default function Footer() {
 
       <div className="ft__bottom">
         <p className="ft__copy">© {year} {BUSINESS.name}. Tüm hakları saklıdır.</p>
-        <p className="ft__sub">ISO 9001, 14001 & 45001 Uyumlu Üretim</p>
+        <p className="ft__sub">{BUSINESS.legalName}</p>
       </div>
 
       <style>{`
         .ft {
           background: var(--color-bg);
-          border-top: 1px solid rgba(201,162,39,0.12);
+          border-top: 1px solid rgba(110,168,230,0.12);
           padding: 5rem 2.5rem 0;
           position: relative;
           overflow: hidden;
@@ -112,16 +110,12 @@ export default function Footer() {
           gap: 4rem;
         }
         .ft__logo {
-          font-family: var(--font-display);
-          font-size: 1.8rem;
-          font-weight: 700;
-          color: var(--color-text);
+          display: inline-block;
+          margin-bottom: 1.25rem;
           text-decoration: none;
-          display: block;
-          line-height: 1;
-          transition: color var(--transition-fast);
+          transition: opacity var(--transition-fast);
         }
-        .ft__logo:hover { color: var(--color-accent); }
+        .ft__logo:hover { opacity: 0.85; }
         .ft__logo-bar {
           width: 2rem; height: 2px;
           background: var(--grad-accent);
@@ -192,16 +186,11 @@ export default function Footer() {
         }
         .ft__copy { font-size: 0.82rem; color: var(--color-text-dim); margin: 0; }
         .ft__sub {
-          font-size: 0.75rem;
-          font-weight: 600;
-          letter-spacing: 0.12em;
-          text-transform: uppercase;
-          color: var(--color-accent-dim);
+          font-size: 0.7rem;
+          font-weight: 500;
+          letter-spacing: 0.04em;
+          color: var(--color-text-dim);
           margin: 0;
-          padding: 0.25rem 0.75rem;
-          border: 1px solid var(--color-accent-dim);
-          border-radius: 999px;
-          filter: brightness(1.4);
         }
         @media (max-width: 900px) {
           .ft__inner { grid-template-columns: 1fr 1fr; gap: 2.5rem; }

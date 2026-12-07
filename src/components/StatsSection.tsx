@@ -3,10 +3,10 @@
 import { useState, useEffect, useRef } from "react";
 
 const STATS = [
-  { value: 6, suffix: "+", label: "Yıl Deneyim" },
-  { value: 200, suffix: "+", label: "Tamamlanan Proje" },
-  { value: 50, suffix: "+", label: "Mutlu Müşteri" },
-  { value: 100, suffix: "%", label: "Kalite Odaklı" },
+  { value: 500, suffix: " mm", label: "Çubukta Ø 6 – 500 mm" },
+  { value: 200, suffix: " mm", label: "Plakada 200 mm'ye kadar" },
+  { value: 7, suffix: "", label: "Savunma & Havacılık Alaşımı" },
+  { value: 100, suffix: "%", label: "Sertifikalı, İzlenebilir Stok" },
 ];
 
 function useCounter(target: number, isVisible: boolean, duration = 1800) {
@@ -37,7 +37,7 @@ function AnimatedStat({
     <div className="hs-stat">
       <span className="hs-stat__value">
         {count}
-        {stat.suffix}
+        {stat.suffix && <span className="hs-stat__suffix">{stat.suffix}</span>}
       </span>
       <span className="hs-stat__label">{stat.label}</span>
     </div>
@@ -72,12 +72,12 @@ export default function StatsSection() {
       <style>{`
         .hh-stats {
           background: var(--color-bg-elevated);
-          border-top: 1px solid rgba(201,162,39,0.12);
-          border-bottom: 1px solid rgba(201,162,39,0.12);
+          border-top: 1px solid rgba(110,168,230,0.12);
+          border-bottom: 1px solid rgba(110,168,230,0.12);
           padding: 3.5rem 2rem;
         }
         .hh-stats__inner {
-          max-width: 900px;
+          max-width: 1000px;
           margin: 0 auto;
           display: grid;
           grid-template-columns: repeat(4, 1fr);
@@ -95,6 +95,7 @@ export default function StatsSection() {
           -webkit-text-fill-color: transparent;
           background-clip: text;
         }
+        .hs-stat__suffix { font-size: 0.45em; margin-left: 0.08em; }
         .hs-stat__label {
           font-size: 0.88rem;
           color: var(--color-text-muted);

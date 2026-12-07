@@ -120,7 +120,7 @@ export default function ServiceGallery({
         }
         .sdg-viewer__overlay {
           position: absolute; inset: 0; pointer-events: none;
-          background: linear-gradient(180deg, transparent 70%, rgba(8,12,18,0.5) 100%);
+          background: linear-gradient(180deg, transparent 70%, rgba(7,16,29,0.5) 100%);
         }
         .sdg-viewer__counter {
           position: absolute; bottom: 1rem; left: 1.25rem;
@@ -130,7 +130,7 @@ export default function ServiceGallery({
         .sdg-arrow {
           position: absolute; top: 50%; transform: translateY(-50%);
           width: 44px; height: 44px; border-radius: 50%;
-          background: rgba(8,12,18,0.5); backdrop-filter: blur(10px);
+          background: rgba(7,16,29,0.5); backdrop-filter: blur(10px);
           border: 1px solid rgba(255,255,255,0.1); color: var(--color-text);
           cursor: pointer; display: flex; align-items: center; justify-content: center;
           opacity: 0; transition: opacity 0.3s, background 0.3s, transform 0.3s, box-shadow 0.3s;
@@ -141,7 +141,7 @@ export default function ServiceGallery({
         .sdg-arrow--next { right: 1rem; }
         .sdg-arrow:hover {
           background: var(--color-accent); color: var(--color-bg);
-          box-shadow: 0 0 20px rgba(201,162,39,0.4);
+          box-shadow: 0 0 20px rgba(110,168,230,0.4);
         }
         .sdg-arrow--prev:hover { transform: translateY(-50%) translateX(-2px); }
         .sdg-arrow--next:hover { transform: translateY(-50%) translateX(2px); }
@@ -159,7 +159,7 @@ export default function ServiceGallery({
         .sdg-thumb:hover { opacity: 0.8; transform: translateY(-2px); }
         .sdg-thumb--active {
           opacity: 1; border-color: var(--color-accent);
-          box-shadow: 0 0 12px rgba(201,162,39,0.3);
+          box-shadow: 0 0 12px rgba(110,168,230,0.3);
         }
         .sdg-thumb__img { width: 100%; height: 100%; object-fit: cover; }
         .sdg-info { position: sticky; top: 6rem; }
@@ -180,7 +180,7 @@ export default function ServiceGallery({
           border: 1px solid var(--color-border); border-radius: var(--radius);
           text-align: center; transition: border-color 0.3s, transform 0.3s;
         }
-        .sdg-spec:hover { border-color: rgba(201,162,39,0.3); transform: translateY(-2px); }
+        .sdg-spec:hover { border-color: rgba(110,168,230,0.3); transform: translateY(-2px); }
         .sdg-spec__value {
           display: block; font-family: var(--font-display);
           font-size: 1.15rem; font-weight: 700;

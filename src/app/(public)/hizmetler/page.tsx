@@ -8,36 +8,36 @@ import RevealOnScroll from "@/components/RevealOnScroll";
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: "Hizmetlerimiz | Maresal Havacılık & Metal",
+  title: "Hizmetlerimiz",
   description:
-    "Havacılık ve savunma sanayiinde ISO 9001, 14001 ve 45001 sertifikalı CNC işleme, metal mühendisliği, kalite kontrol, 5 eksen işleme, yüzey işlemleri ve prototip Ar-Ge hizmetleri.",
+    "Sertifikalı alüminyum tedariki ve hassas kesim, mühendislik ve danışmanlık, metal geri dönüşüm ve endüstriyel yazılım hizmetleri. Ankara İvedik OSB.",
   openGraph: {
-    title: "Hizmetlerimiz | Maresal Havacılık & Metal",
+    title: "Hizmetlerimiz | Mareşal Endüstri",
     description:
-      "Havacılık ve savunma sanayiinde ISO 9001, 14001 ve 45001 sertifikalı, tam kapsamlı üretim ve mühendislik hizmetleri.",
+      "Mühendislik, alüminyum, geri dönüşüm ve yazılım: savunma ve havacılık sanayii için uçtan uca çözümler.",
     type: "website",
   },
 };
 
 const CAPABILITIES = [
-  { label: "Tolerans", value: "±0.005mm" },
-  { label: "Max Parça", value: "2000mm" },
-  { label: "Malzeme Çeşidi", value: "30+" },
-  { label: "Günlük Kapasite", value: "500+ Parça" },
+  { label: "Çubuk Çapı", value: "Ø 6–500 mm" },
+  { label: "Plaka Kalınlığı", value: "200 mm'ye kadar" },
+  { label: "Alaşım Serisi", value: "2xxx–7xxx" },
+  { label: "Sertifika", value: "EN 10204 3.1" },
 ];
 
 const PROCESS = [
-  { num: "01", title: "Teknik İnceleme", desc: "Çizim ve spesifikasyon analizi, üretilebilirlik değerlendirmesi" },
-  { num: "02", title: "Teklif & Planlama", desc: "Detaylı fiyatlama, malzeme ve süreç planlaması" },
-  { num: "03", title: "Üretim", desc: "CNC işleme, yüzey işlem ve montaj süreçleri" },
-  { num: "04", title: "Kalite & Teslimat", desc: "Kapsamlı test, dokümantasyon ve zamanında teslimat" },
+  { num: "01", title: "Talep & Analiz", desc: "Alaşım, temper, ölçü, tolerans ve adet gereksinimlerinin değerlendirilmesi" },
+  { num: "02", title: "Teklif & Malzeme", desc: "Sertifikalı stoktan malzeme tahsisi ve hızlı fiyat teklifi" },
+  { num: "03", title: "Kesim & Hazırlık", desc: "Hassas kesim, yüzey frezeleme, markalama ve etiketleme" },
+  { num: "04", title: "Kontrol & Teslimat", desc: "Boyutsal kontrol, EN 10204 3.1 belge seti ve korumalı paketleme" },
 ];
 
 const HIGHLIGHTS = [
-  "ISO 9001, 14001 & 45001 sertifikalı",
-  "Mikron hassasiyette üretim",
-  "Tam izlenebilirlik ve dokümantasyon",
-  "Zamanında teslimat garantisi",
+  "EN 10204 3.1 sertifikalı malzeme",
+  "İstenen ölçüde hassas kesim",
+  "Dökümden parçaya tam izlenebilirlik",
+  "Ankara deposundan hızlı teslimat",
 ];
 
 export default async function ServicesPage() {
@@ -48,8 +48,8 @@ export default async function ServicesPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Maresal Hizmetler",
-    description: "Havacılık ve savunma sanayiinde ISO sertifikalı üretim hizmetleri",
+    name: "Mareşal Endüstri Hizmetleri",
+    description: "Mühendislik, alüminyum tedariki ve kesim, geri dönüşüm ve yazılım hizmetleri",
     numberOfItems: allServices.length,
     itemListElement: allServices.map((svc, i) => ({
       "@type": "ListItem",
@@ -73,7 +73,7 @@ export default async function ServicesPage() {
 
       {/* Hero */}
       <section className="sv-hero" aria-label="Hizmetler">
-        <div className="sv-hero__bg" role="img" aria-label="Havacılık üretimi" />
+        <div className="sv-hero__bg" role="img" aria-label="Alüminyum ve metal işleme" />
         <div className="sv-hero__overlay" />
         <div className="sv-hero__particles" aria-hidden="true">
           <span className="sv-hero__dot sv-hero__dot--1" />
@@ -89,11 +89,11 @@ export default async function ServicesPage() {
           </nav>
           <span className="sv-hero__label">Hizmetlerimiz</span>
           <h1 className="sv-hero__title">
-            <span>Metal & Alüminyum</span>
-            <span className="sv-hero__title--gold">İşleme Çözümleri</span>
+            <span>Mühendislik & Alüminyum</span>
+            <span className="sv-hero__title--gold">Uçtan Uca Çözümler</span>
           </h1>
           <p className="sv-hero__subtitle">
-            Havacılık ve savunma sanayiinde ISO 9001, 14001 ve 45001 sertifikalı, tam kapsamlı üretim ve mühendislik hizmetleri.
+            Mühendislik, alüminyum tedariki ve hassas kesim, metal geri dönüşüm ve yazılım: savunma ve havacılık sanayiine güçlü malzeme, güvenilir ortaklık.
           </p>
         </div>
       </section>
@@ -190,8 +190,8 @@ export default async function ServicesPage() {
           <RevealOnScroll direction="left">
             <div className="sv-highlight__img">
               <Image
-                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900&q=90"
-                alt="Havacılık üretim tesisi"
+                src="/images/products/hero-stack.webp"
+                alt="Mareşal sertifikalı alüminyum levha, plaka ve çubuk stoğu"
                 width={640}
                 height={480}
                 className="sv-highlight__img-el"
@@ -203,13 +203,13 @@ export default async function ServicesPage() {
             <div className="sv-highlight__body">
               <span className="section__label">Neden Biz?</span>
               <h2 className="sv-highlight__title">
-                Havacılıkta Güvenilir
+                Güçlü Malzeme,
                 <br />
-                Çözüm Ortağı
+                Güvenilir Ortak
               </h2>
               <p className="section__text">
-                6 yılı aşkın sektör deneyimimiz, ISO sertifikalı süreçlerimiz ve 200&apos;den fazla
-                tamamlanan projemizle güvenilirliğimizi kanıtlıyoruz.
+                Malzemeyi yalnızca satmıyor, üretim hattınıza hazır hale getiriyoruz. Kesim, yüzey
+                hazırlama ve markalama ile işleme sürenizi ve firenizi azaltıyoruz.
               </p>
               <div className="sv-highlight__checks">
                 {HIGHLIGHTS.map((h) => (
@@ -256,15 +256,15 @@ export default async function ServicesPage() {
         }
         .sv-hero__bg {
           position: absolute; inset: -4%;
-          background: url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=85') center/cover;
+          background: url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1920&q=85') center/cover;
           animation: svBgZoom 15s ease-out forwards;
         }
         @keyframes svBgZoom { from { transform: scale(1.1); } to { transform: scale(1); } }
         .sv-hero__overlay {
           position: absolute; inset: 0;
           background: linear-gradient(180deg,
-            rgba(8,12,18,0.5) 0%, rgba(8,12,18,0.35) 40%,
-            rgba(8,12,18,0.7) 80%, rgba(8,12,18,0.95) 100%);
+            rgba(7,16,29,0.5) 0%, rgba(7,16,29,0.35) 40%,
+            rgba(7,16,29,0.7) 80%, rgba(7,16,29,0.95) 100%);
         }
         .sv-hero__particles { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
         .sv-hero__dot {
@@ -294,8 +294,8 @@ export default async function ServicesPage() {
         .sv-hero__label {
           display: inline-block; font-size: 0.72rem; font-weight: 600;
           letter-spacing: 0.22em; text-transform: uppercase; color: var(--color-accent);
-          padding: 0.35rem 1rem; border: 1px solid rgba(201,162,39,0.3);
-          border-radius: 999px; background: rgba(201,162,39,0.08);
+          padding: 0.35rem 1rem; border: 1px solid rgba(110,168,230,0.3);
+          border-radius: 999px; background: rgba(110,168,230,0.08);
           backdrop-filter: blur(8px); margin-bottom: 1.5rem;
         }
         .sv-hero__title {
@@ -318,8 +318,8 @@ export default async function ServicesPage() {
         .sv-main-section {
           padding: var(--space-2xl) var(--space-lg);
           background: linear-gradient(180deg, var(--color-bg) 0%, var(--color-bg-elevated) 100%);
-          border-top: 1px solid rgba(201,162,39,0.12);
-          border-bottom: 1px solid rgba(201,162,39,0.08);
+          border-top: 1px solid rgba(110,168,230,0.12);
+          border-bottom: 1px solid rgba(110,168,230,0.08);
         }
         .sv-main-section__wrap { max-width: 1100px; margin: 0 auto; }
         .sv-main-section__head { text-align: center; margin-bottom: 2.5rem; }
@@ -327,7 +327,7 @@ export default async function ServicesPage() {
           display: grid; grid-template-columns: 1.2fr 1fr;
           gap: 3rem; align-items: center;
           background: var(--color-bg-elevated);
-          border: 1px solid rgba(201,162,39,0.2);
+          border: 1px solid rgba(110,168,230,0.2);
           border-radius: var(--radius-lg);
           overflow: hidden;
           transition: transform 0.4s var(--ease), box-shadow 0.4s, border-color 0.3s;
@@ -335,8 +335,8 @@ export default async function ServicesPage() {
         }
         .sv-main-card:hover {
           transform: translateY(-4px);
-          box-shadow: 0 24px 64px rgba(0,0,0,0.4), 0 0 0 1px rgba(201,162,39,0.25);
-          border-color: rgba(201,162,39,0.3);
+          box-shadow: 0 24px 64px rgba(0,0,0,0.4), 0 0 0 1px rgba(110,168,230,0.25);
+          border-color: rgba(110,168,230,0.3);
         }
         .sv-main-card__img-wrap {
           position: relative; aspect-ratio: 16/10; overflow: hidden;
@@ -345,13 +345,13 @@ export default async function ServicesPage() {
         .sv-main-card:hover .sv-main-card__img { transform: scale(1.06); }
         .sv-main-card__img-overlay {
           position: absolute; inset: 0;
-          background: linear-gradient(90deg, transparent 40%, rgba(8,12,18,0.6) 100%);
+          background: linear-gradient(90deg, transparent 40%, rgba(7,16,29,0.6) 100%);
         }
         .sv-main-card__tag {
           position: absolute; top: 1.25rem; left: 1.25rem;
           padding: 0.35rem 0.9rem;
-          background: rgba(201,162,39,0.2); backdrop-filter: blur(8px);
-          border: 1px solid rgba(201,162,39,0.4); color: var(--color-accent);
+          background: rgba(110,168,230,0.2); backdrop-filter: blur(8px);
+          border: 1px solid rgba(110,168,230,0.4); color: var(--color-accent);
           font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em;
           text-transform: uppercase; border-radius: var(--radius-pill);
         }
@@ -385,7 +385,7 @@ export default async function ServicesPage() {
         .sv-main-card__cta:hover {
           background: var(--color-accent-lt);
           transform: translateX(4px);
-          box-shadow: 0 4px 20px rgba(201,162,39,0.35);
+          box-shadow: 0 4px 20px rgba(110,168,230,0.35);
         }
         @media (max-width: 900px) {
           .sv-main-card { grid-template-columns: 1fr; }
@@ -395,8 +395,8 @@ export default async function ServicesPage() {
         /* ═══ CAPABILITIES ═══ */
         .sv-caps {
           background: var(--color-bg-elevated);
-          border-top: 1px solid rgba(201,162,39,0.1);
-          border-bottom: 1px solid rgba(201,162,39,0.1);
+          border-top: 1px solid rgba(110,168,230,0.1);
+          border-bottom: 1px solid rgba(110,168,230,0.1);
           padding: 3rem 2rem;
         }
         .sv-caps__inner {
@@ -450,7 +450,7 @@ export default async function ServicesPage() {
         }
         .sv-card:hover {
           transform: translateY(-8px);
-          box-shadow: 0 24px 64px rgba(0,0,0,0.45), 0 0 0 1px rgba(201,162,39,0.2);
+          box-shadow: 0 24px 64px rgba(0,0,0,0.45), 0 0 0 1px rgba(110,168,230,0.2);
           border-color: transparent;
         }
         .sv-card__img-wrap { position: relative; height: 200px; overflow: hidden; flex-shrink: 0; }
@@ -458,13 +458,13 @@ export default async function ServicesPage() {
         .sv-card:hover .sv-card__img { transform: scale(1.1); }
         .sv-card__img-overlay {
           position: absolute; inset: 0;
-          background: linear-gradient(180deg, transparent 30%, rgba(8,12,18,0.8) 100%);
+          background: linear-gradient(180deg, transparent 30%, rgba(7,16,29,0.8) 100%);
         }
         .sv-card__tag {
           position: absolute; top: 0.85rem; right: 0.85rem;
           padding: 0.25rem 0.7rem;
-          background: rgba(8,12,18,0.7); backdrop-filter: blur(8px);
-          border: 1px solid rgba(201,162,39,0.3); color: var(--color-accent);
+          background: rgba(7,16,29,0.7); backdrop-filter: blur(8px);
+          border: 1px solid rgba(110,168,230,0.3); color: var(--color-accent);
           font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em;
           text-transform: uppercase; border-radius: var(--radius-pill);
         }
@@ -491,7 +491,7 @@ export default async function ServicesPage() {
         .sv-card__features svg { color: var(--color-accent); flex-shrink: 0; }
         .sv-card__cta {
           display: inline-flex; align-items: center; gap: 0.5rem;
-          border: 1.5px solid rgba(201,162,39,0.3);
+          border: 1.5px solid rgba(110,168,230,0.3);
           color: var(--color-accent); font-size: 0.85rem; font-weight: 600;
           padding: 0.6rem 1.1rem; border-radius: var(--radius-pill);
           align-self: flex-start; margin-top: auto;
@@ -500,13 +500,13 @@ export default async function ServicesPage() {
         }
         .sv-card:hover .sv-card__cta {
           background: var(--color-accent); color: var(--color-bg);
-          box-shadow: 0 4px 16px rgba(201,162,39,0.3);
+          box-shadow: 0 4px 16px rgba(110,168,230,0.3);
         }
         .sv-card__cta svg { transition: transform 0.2s; }
         .sv-card:hover .sv-card__cta svg { transform: translateX(3px); }
         .sv-card__shine {
           position: absolute; top: 0; left: -100%; width: 60%; height: 100%;
-          background: linear-gradient(90deg, transparent 0%, rgba(201,162,39,0.04) 50%, transparent 100%);
+          background: linear-gradient(90deg, transparent 0%, rgba(110,168,230,0.04) 50%, transparent 100%);
           transform: skewX(-15deg); transition: left 0.6s var(--ease); pointer-events: none;
         }
         .sv-card:hover .sv-card__shine { left: 120%; }
@@ -525,19 +525,19 @@ export default async function ServicesPage() {
           transition: border-color 0.3s, transform 0.4s var(--ease), box-shadow 0.4s;
         }
         .sv-pstep:hover {
-          border-color: rgba(201,162,39,0.3);
+          border-color: rgba(110,168,230,0.3);
           transform: translateY(-4px); box-shadow: 0 12px 36px rgba(0,0,0,0.3);
         }
         .sv-pstep__num {
           display: flex; align-items: center; justify-content: center;
           width: 44px; height: 44px; border-radius: 50%;
-          background: rgba(201,162,39,0.1); border: 2px solid rgba(201,162,39,0.3);
+          background: rgba(110,168,230,0.1); border: 2px solid rgba(110,168,230,0.3);
           color: var(--color-accent);
           font-family: var(--font-display); font-size: 0.9rem; font-weight: 700;
           margin: 0 auto 1rem; transition: background 0.3s, box-shadow 0.3s;
         }
         .sv-pstep:hover .sv-pstep__num {
-          background: rgba(201,162,39,0.2); box-shadow: 0 0 20px rgba(201,162,39,0.2);
+          background: rgba(110,168,230,0.2); box-shadow: 0 0 20px rgba(110,168,230,0.2);
         }
         .sv-pstep__title {
           font-family: var(--font-display);
@@ -557,7 +557,7 @@ export default async function ServicesPage() {
         }
         .sv-highlight__img {
           border-radius: var(--radius-lg); overflow: hidden;
-          box-shadow: var(--shadow-lg); border: 1px solid rgba(201,162,39,0.15);
+          box-shadow: var(--shadow-lg); border: 1px solid rgba(110,168,230,0.15);
         }
         .sv-highlight__img-el {
           width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; display: block;
@@ -585,7 +585,7 @@ export default async function ServicesPage() {
         }
         .sv-highlight__cta:hover {
           background: var(--color-accent-lt); transform: translateY(-2px);
-          box-shadow: 0 8px 32px rgba(201,162,39,0.3);
+          box-shadow: 0 8px 32px rgba(110,168,230,0.3);
         }
         .sv-highlight__cta svg { transition: transform 0.3s var(--ease); }
         .sv-highlight__cta:hover svg { transform: translateX(4px); }
@@ -598,7 +598,7 @@ export default async function ServicesPage() {
         .sv-cta__glow {
           position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
           width: 600px; height: 350px;
-          background: radial-gradient(ellipse, rgba(201,162,39,0.1) 0%, transparent 70%);
+          background: radial-gradient(ellipse, rgba(110,168,230,0.1) 0%, transparent 70%);
           pointer-events: none;
         }
         .sv-cta__inner { position: relative; max-width: 600px; margin: 0 auto; }
@@ -623,7 +623,7 @@ export default async function ServicesPage() {
         }
         .sv-btn--primary:hover {
           background: var(--color-accent-lt); transform: translateY(-2px);
-          box-shadow: 0 8px 32px rgba(201,162,39,0.3);
+          box-shadow: 0 8px 32px rgba(110,168,230,0.3);
         }
         .sv-btn--outline {
           background: transparent; color: var(--color-text-muted);

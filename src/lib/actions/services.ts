@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createAdminSupabase } from "@/lib/supabase/admin";
+import { requireAdmin } from "@/lib/auth";
 import type { Service, ServiceInsert, ServiceUpdate } from "@/types/service";
 
 export async function getServices(): Promise<Service[]> {
@@ -76,6 +77,7 @@ export async function getServiceBySlug(
 export async function createService(
   service: ServiceInsert
 ): Promise<Service> {
+  await requireAdmin();
   const supabase = createAdminSupabase();
   if (!supabase) throw new Error("Supabase is not configured");
   const { data, error } = await supabase
@@ -95,6 +97,7 @@ export async function updateService(
   id: string,
   updates: ServiceUpdate
 ): Promise<Service> {
+  await requireAdmin();
   const supabase = createAdminSupabase();
   if (!supabase) throw new Error("Supabase is not configured");
   const { data, error } = await supabase
@@ -113,6 +116,7 @@ export async function updateService(
 }
 
 export async function deleteService(id: string): Promise<void> {
+  await requireAdmin();
   const supabase = createAdminSupabase();
   if (!supabase) throw new Error("Supabase is not configured");
   const { error } = await supabase.from("services").delete().eq("id", id);
@@ -145,6 +149,7 @@ export async function toggleServiceActive(
   id: string,
   isActive: boolean
 ): Promise<void> {
+  await requireAdmin();
   const supabase = createAdminSupabase();
   if (!supabase) throw new Error("Supabase is not configured");
   const { error } = await supabase

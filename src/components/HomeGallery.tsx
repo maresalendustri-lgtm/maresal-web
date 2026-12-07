@@ -2,17 +2,11 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
+import { GALLERY_IMAGES } from "@/lib/gallery";
 
 type GalleryImage = { url: string; alt: string; cat: string };
 
-const DEFAULT_HOME_GALLERY: GalleryImage[] = [
-  { url: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=90", alt: "Uçak kanadı detayı", cat: "Havacılık" },
-  { url: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&q=90", alt: "Metal işleme atölyesi", cat: "Metal" },
-  { url: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1200&q=90", alt: "Alüminyum parça imalatı", cat: "Alüminyum" },
-  { url: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1200&q=90", alt: "CNC üretim", cat: "Metal" },
-  { url: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=1200&q=90", alt: "Kalite kontrol", cat: "Kalite" },
-  { url: "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1200&q=90", alt: "Havacılık bileşenleri", cat: "Havacılık" },
-];
+const DEFAULT_HOME_GALLERY: GalleryImage[] = GALLERY_IMAGES.slice(0, 6);
 
 export default function HomeGallery({ images = DEFAULT_HOME_GALLERY }: { images?: GalleryImage[] }) {
   const gallery = images.length > 0 ? images : DEFAULT_HOME_GALLERY;
@@ -189,7 +183,7 @@ export default function HomeGallery({ images = DEFAULT_HOME_GALLERY }: { images?
         .hg__overlay {
           position: absolute;
           inset: 0;
-          background: linear-gradient(180deg, transparent 30%, rgba(8,12,18,0.85) 100%);
+          background: linear-gradient(180deg, transparent 30%, rgba(7,16,29,0.85) 100%);
           display: flex;
           flex-direction: column;
           justify-content: flex-end;
@@ -206,8 +200,8 @@ export default function HomeGallery({ images = DEFAULT_HOME_GALLERY }: { images?
           letter-spacing: 0.16em;
           text-transform: uppercase;
           color: var(--color-accent);
-          background: rgba(201,162,39,0.12);
-          border: 1px solid rgba(201,162,39,0.3);
+          background: rgba(110,168,230,0.12);
+          border: 1px solid rgba(110,168,230,0.3);
           padding: 0.2rem 0.65rem;
           border-radius: 999px;
           margin-bottom: 0.5rem;
@@ -315,7 +309,7 @@ export default function HomeGallery({ images = DEFAULT_HOME_GALLERY }: { images?
           justify-content: center;
           transition: background 0.2s;
         }
-        .lb__arrow:hover { background: rgba(201,162,39,0.3); }
+        .lb__arrow:hover { background: rgba(110,168,230,0.3); }
         .lb__arrow--prev { left: -4rem; }
         .lb__arrow--next { right: -4rem; }
         @media (max-width: 768px) {

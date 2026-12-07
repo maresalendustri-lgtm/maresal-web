@@ -348,7 +348,7 @@ export default function AdminGalleryClient({
 
         .ag__filters{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap;margin-bottom:1.25rem}
         .ag__filter{padding:.4rem .85rem;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-pill);color:var(--color-text-muted);font-size:.78rem;font-weight:500;cursor:pointer;transition:all .2s}
-        .ag__filter:hover{color:var(--color-accent);border-color:rgba(201,162,39,.25)}
+        .ag__filter:hover{color:var(--color-accent);border-color:rgba(110,168,230,.25)}
         .ag__filter--active{background:var(--color-accent);color:var(--color-bg);border-color:var(--color-accent);font-weight:700}
         .ag__filter-count{margin-left:auto;font-size:.75rem;color:var(--color-text-dim)}
 
@@ -356,7 +356,7 @@ export default function AdminGalleryClient({
         .ag__upload-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;min-height:180px;background:var(--color-bg-elevated);border:2px dashed var(--color-border);border-radius:var(--radius-lg);color:var(--color-text-dim);cursor:pointer;transition:all .3s}
         .ag__upload-card span:first-of-type{font-size:.85rem;font-weight:600}
         .ag__upload-hint{font-size:.68rem;color:var(--color-text-dim)}
-        .ag__upload-card:hover{border-color:rgba(201,162,39,.3);color:var(--color-accent);background:rgba(201,162,39,.03)}
+        .ag__upload-card:hover{border-color:rgba(110,168,230,.3);color:var(--color-accent);background:rgba(110,168,230,.03)}
 
         .ag__item{background:var(--color-bg-elevated);border:1px solid var(--color-border);border-radius:var(--radius-lg);overflow:hidden;transition:border-color .25s,transform .25s}
         .ag__item:hover{border-color:rgba(255,255,255,.12);transform:translateY(-2px)}

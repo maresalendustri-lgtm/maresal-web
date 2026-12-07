@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { signOut } from "@/lib/actions/auth";
 import {
   LayoutDashboard,
   Wrench,
@@ -24,11 +25,19 @@ const NAV = [
   { label: "Hizmetler", href: "/admin/hizmetler", icon: Wrench },
   { label: "Hakkımızda", href: "/admin/hakkimizda", icon: Info },
   { label: "Galeri", href: "/admin/galeri", icon: ImageIcon },
-  { label: "Mesajlar", href: "/admin/mesajlar", icon: MessageSquare, badge: 3 },
+  { label: "Mesajlar", href: "/admin/mesajlar", icon: MessageSquare, badge: true },
   { label: "Ayarlar", href: "/admin/ayarlar", icon: Settings },
 ];
 
-export default function AdminShell({ children }: { children: React.ReactNode }) {
+export default function AdminShell({
+  children,
+  unreadCount = 0,
+  userEmail = "",
+}: {
+  children: React.ReactNode;
+  unreadCount?: number;
+  userEmail?: string;
+}) {
   const pathname = usePathname();
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -63,10 +72,10 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           {/* Logo */}
           <div className="adm__side-logo">
             <Link href="/admin" className="adm__logo-link" onClick={() => setMobileOpen(false)}>
-              <span className="adm__logo-icon">M</span>
+              <img src="/brand/mark-light.png" alt="" className="adm__logo-icon" />
               {!collapsed && (
                 <div className="adm__logo-text">
-                  <span className="adm__logo-brand">MARESAL</span>
+                  <span className="adm__logo-brand">MAREŞAL</span>
                   <span className="adm__logo-sub">Yönetim Paneli</span>
                 </div>
               )}
@@ -88,10 +97,10 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
                 >
                   <Icon size={20} className="adm__nav-icon" />
                   {!collapsed && <span className="adm__nav-label">{item.label}</span>}
-                  {item.badge && !collapsed && (
-                    <span className="adm__nav-badge">{item.badge}</span>
+                  {item.badge && unreadCount > 0 && !collapsed && (
+                    <span className="adm__nav-badge">{unreadCount}</span>
                   )}
-                  {item.badge && collapsed && <span className="adm__nav-dot" />}
+                  {item.badge && unreadCount > 0 && collapsed && <span className="adm__nav-dot" />}
                 </Link>
               );
             })}
@@ -133,11 +142,18 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
               <h1 className="adm__page-title">{pageTitle}</h1>
             </div>
             <div className="adm__topbar-right">
-              <button className="adm__bell" title="Bildirimler">
+              <Link href="/admin/mesajlar" className="adm__bell" title={unreadCount > 0 ? `${unreadCount} okunmamış mesaj` : "Mesajlar"}>
                 <Bell size={18} />
-                <span className="adm__bell-dot" />
-              </button>
-              <div className="adm__avatar" title="Admin">A</div>
+                {unreadCount > 0 && <span className="adm__bell-dot" />}
+              </Link>
+              <div className="adm__avatar" title={userEmail || "Admin"}>
+                {(userEmail || "A").charAt(0).toUpperCase()}
+              </div>
+              <form action={signOut}>
+                <button type="submit" className="adm__bell" title="Çıkış yap" aria-label="Çıkış yap">
+                  <LogOut size={17} />
+                </button>
+              </form>
             </div>
           </header>
 
@@ -215,16 +231,9 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           text-decoration: none;
         }
         .adm__logo-icon {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          width: 36px; height: 36px;
-          border-radius: 10px;
-          background: var(--grad-accent);
-          font-family: var(--font-display);
-          font-size: 0.9rem;
-          font-weight: 700;
-          color: var(--color-bg);
+          display: block;
+          height: 30px;
+          width: auto;
           flex-shrink: 0;
         }
         .adm__logo-brand {
@@ -233,7 +242,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           font-size: 0.85rem;
           font-weight: 700;
           letter-spacing: 0.18em;
-          color: var(--color-accent);
+          color: #fff;
         }
         .adm__logo-sub {
           display: block;
@@ -323,7 +332,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           transition: border-color 0.2s, color 0.2s;
         }
         .adm__collapse-btn:hover {
-          border-color: rgba(201,162,39,0.25);
+          border-color: rgba(110,168,230,0.25);
           color: var(--color-accent);
         }
         @media (min-width: 768px) {
@@ -406,7 +415,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
           transition: border-color 0.2s, color 0.2s;
         }
         .adm__bell:hover {
-          border-color: rgba(201,162,39,0.25);
+          border-color: rgba(110,168,230,0.25);
           color: var(--color-accent);
         }
         .adm__bell-dot {

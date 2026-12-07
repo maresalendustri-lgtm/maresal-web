@@ -27,10 +27,10 @@ export async function generateMetadata({
   if (!service) return { title: "Hizmet Bulunamadı" };
 
   return {
-    title: `${service.title} | Maresal Havacılık & Metal`,
+    title: service.title,
     description: service.description,
     openGraph: {
-      title: `${service.title} | Maresal`,
+      title: `${service.title} | Mareşal Endüstri`,
       description: service.description,
       type: "article",
       ...(service.hero_image ? { images: [{ url: service.hero_image }] } : {}),
@@ -57,7 +57,7 @@ export default async function ServiceDetailPage({
     description: service.detail_description || service.description,
     provider: {
       "@type": "Organization",
-      name: "Maresal Havacılık & Metal",
+      name: "Mareşal Endüstri",
       url: "https://maresalendustri.com",
     },
     ...(service.hero_image ? { image: service.hero_image } : {}),
@@ -320,8 +320,8 @@ export default async function ServiceDetailPage({
         .sd-hero__overlay {
           position: absolute; inset: 0;
           background: linear-gradient(180deg,
-            rgba(8,12,18,0.3) 0%, rgba(8,12,18,0.2) 30%,
-            rgba(8,12,18,0.6) 65%, rgba(8,12,18,0.97) 100%);
+            rgba(7,16,29,0.3) 0%, rgba(7,16,29,0.2) 30%,
+            rgba(7,16,29,0.6) 65%, rgba(7,16,29,0.97) 100%);
         }
         .sd-hero__content {
           position: relative; z-index: 2;
@@ -338,8 +338,8 @@ export default async function ServiceDetailPage({
         .sd-hero__tag {
           display: inline-block; font-size: 0.68rem; font-weight: 700;
           letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-accent);
-          padding: 0.32rem 0.9rem; border: 1px solid rgba(201,162,39,0.3);
-          border-radius: 999px; background: rgba(201,162,39,0.08);
+          padding: 0.32rem 0.9rem; border: 1px solid rgba(110,168,230,0.3);
+          border-radius: 999px; background: rgba(110,168,230,0.08);
           backdrop-filter: blur(8px); margin-bottom: 1.25rem;
         }
         .sd-hero__title {
@@ -355,7 +355,7 @@ export default async function ServiceDetailPage({
         .sd-hero__pres-btn {
           display: inline-flex; align-items: center; gap: 0.5rem;
           padding: 0.6rem 1.3rem;
-          background: rgba(201,162,39,0.1); border: 1px solid rgba(201,162,39,0.3);
+          background: rgba(110,168,230,0.1); border: 1px solid rgba(110,168,230,0.3);
           color: var(--color-accent); font-size: 0.82rem; font-weight: 600;
           border-radius: var(--radius-pill);
           backdrop-filter: blur(10px); letter-spacing: 0.03em;
@@ -363,14 +363,14 @@ export default async function ServiceDetailPage({
         }
         .sd-hero__pres-btn:hover {
           background: var(--color-accent); color: var(--color-bg);
-          box-shadow: 0 0 24px rgba(201,162,39,0.4); transform: translateY(-2px);
+          box-shadow: 0 0 24px rgba(110,168,230,0.4); transform: translateY(-2px);
         }
         .sd-hero__scroll {
           position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); z-index: 2;
         }
         .sd-hero__scroll-line {
           display: block; width: 1px; height: 44px;
-          background: linear-gradient(to bottom, rgba(201,162,39,0.6), transparent);
+          background: linear-gradient(to bottom, rgba(110,168,230,0.6), transparent);
           animation: scrollBounce 2.2s ease-in-out infinite;
         }
 
@@ -404,7 +404,7 @@ export default async function ServiceDetailPage({
         }
         .sd-features__cta:hover {
           background: var(--color-accent-lt); transform: translateY(-2px);
-          box-shadow: 0 8px 32px rgba(201,162,39,0.3);
+          box-shadow: 0 8px 32px rgba(110,168,230,0.3);
         }
         .sd-features__cta svg { transition: transform 0.3s var(--ease); }
         .sd-features__cta:hover svg { transform: translateX(4px); }
@@ -415,12 +415,12 @@ export default async function ServiceDetailPage({
           display: flex; align-items: flex-start; gap: 0.85rem;
           transition: border-color 0.3s, transform 0.3s var(--ease);
         }
-        .sd-feat:hover { border-color: rgba(201,162,39,0.25); transform: translateY(-3px); }
+        .sd-feat:hover { border-color: rgba(110,168,230,0.25); transform: translateY(-3px); }
         .sd-feat__num {
           font-family: var(--font-display); font-size: 0.85rem; font-weight: 700;
           color: var(--color-accent); flex-shrink: 0;
           width: 32px; height: 32px; border-radius: 50%;
-          background: rgba(201,162,39,0.1); border: 1px solid rgba(201,162,39,0.25);
+          background: rgba(110,168,230,0.1); border: 1px solid rgba(110,168,230,0.25);
           display: flex; align-items: center; justify-content: center;
         }
         .sd-feat__text { font-size: 0.88rem; color: var(--color-text-muted); line-height: 1.5; }
@@ -447,7 +447,7 @@ export default async function ServiceDetailPage({
         .sd-bento__item:hover .sd-bento__img { transform: scale(1.08); filter: brightness(1); }
         .sd-bento__overlay {
           position: absolute; inset: 0;
-          background: linear-gradient(180deg, transparent 50%, rgba(8,12,18,0.75) 100%);
+          background: linear-gradient(180deg, transparent 50%, rgba(7,16,29,0.75) 100%);
           display: flex; align-items: flex-end; padding: 1.25rem;
           opacity: 0; transition: opacity 0.35s;
         }
@@ -463,18 +463,18 @@ export default async function ServiceDetailPage({
         .sd-pstep__marker { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; }
         .sd-pstep__num {
           width: 44px; height: 44px; border-radius: 50%;
-          background: rgba(201,162,39,0.1); border: 2px solid rgba(201,162,39,0.3);
+          background: rgba(110,168,230,0.1); border: 2px solid rgba(110,168,230,0.3);
           color: var(--color-accent); font-family: var(--font-display);
           font-size: 0.88rem; font-weight: 700;
           display: flex; align-items: center; justify-content: center;
           transition: background 0.3s, box-shadow 0.3s;
         }
         .sd-pstep:hover .sd-pstep__num {
-          background: rgba(201,162,39,0.2); box-shadow: 0 0 18px rgba(201,162,39,0.2);
+          background: rgba(110,168,230,0.2); box-shadow: 0 0 18px rgba(110,168,230,0.2);
         }
         .sd-pstep__line {
           display: block; width: 2px; flex: 1; min-height: 32px;
-          background: linear-gradient(to bottom, rgba(201,162,39,0.3), rgba(201,162,39,0.05));
+          background: linear-gradient(to bottom, rgba(110,168,230,0.3), rgba(110,168,230,0.05));
         }
         .sd-pstep__content { padding-bottom: 2.5rem; }
         .sd-pstep__title {
@@ -501,7 +501,7 @@ export default async function ServiceDetailPage({
         .sd-rcard:hover {
           transform: translateY(-6px);
           box-shadow: 0 20px 50px rgba(0,0,0,0.4);
-          border-color: rgba(201,162,39,0.2);
+          border-color: rgba(110,168,230,0.2);
         }
         .sd-rcard__img-wrap { position: relative; height: 180px; overflow: hidden; }
         .sd-rcard__img {
@@ -510,12 +510,12 @@ export default async function ServiceDetailPage({
         .sd-rcard:hover .sd-rcard__img { transform: scale(1.08); }
         .sd-rcard__img-overlay {
           position: absolute; inset: 0;
-          background: linear-gradient(180deg, transparent 40%, rgba(8,12,18,0.7) 100%);
+          background: linear-gradient(180deg, transparent 40%, rgba(7,16,29,0.7) 100%);
         }
         .sd-rcard__tag {
           position: absolute; top: 0.75rem; right: 0.75rem;
-          padding: 0.2rem 0.6rem; background: rgba(8,12,18,0.7);
-          backdrop-filter: blur(8px); border: 1px solid rgba(201,162,39,0.3);
+          padding: 0.2rem 0.6rem; background: rgba(7,16,29,0.7);
+          backdrop-filter: blur(8px); border: 1px solid rgba(110,168,230,0.3);
           color: var(--color-accent); font-size: 0.65rem; font-weight: 700;
           letter-spacing: 0.12em; text-transform: uppercase;
           border-radius: var(--radius-pill);
@@ -544,7 +544,7 @@ export default async function ServiceDetailPage({
         .sd-cta__glow {
           position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
           width: 600px; height: 350px;
-          background: radial-gradient(ellipse, rgba(201,162,39,0.1) 0%, transparent 70%);
+          background: radial-gradient(ellipse, rgba(110,168,230,0.1) 0%, transparent 70%);
           pointer-events: none;
         }
         .sd-cta__inner { position: relative; max-width: 600px; margin: 0 auto; }
@@ -567,7 +567,7 @@ export default async function ServiceDetailPage({
         .sd-btn--primary { background: var(--color-accent); color: var(--color-bg); }
         .sd-btn--primary:hover {
           background: var(--color-accent-lt); transform: translateY(-2px);
-          box-shadow: 0 8px 32px rgba(201,162,39,0.3);
+          box-shadow: 0 8px 32px rgba(110,168,230,0.3);
         }
         .sd-btn--outline {
           background: transparent; color: var(--color-text-muted);

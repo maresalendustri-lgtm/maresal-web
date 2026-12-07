@@ -2,6 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createAdminSupabase } from "@/lib/supabase/admin";
+import { requireAdmin } from "@/lib/auth";
 import type { GalleryImage } from "@/lib/gallery";
 
 export async function getGalleryImages(): Promise<GalleryImage[]> {
@@ -25,6 +26,7 @@ export async function getGalleryImages(): Promise<GalleryImage[]> {
 export async function saveGalleryImages(
   images: GalleryImage[]
 ): Promise<void> {
+  await requireAdmin();
   const supabase = createAdminSupabase();
   if (!supabase) throw new Error("Supabase is not configured");
 

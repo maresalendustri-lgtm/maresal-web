@@ -17,9 +17,7 @@ export default function AdminSettingsPage() {
     email: BUSINESS.email,
     phone: BUSINESS.phone,
     phoneDisplay: BUSINESS.phoneDisplay,
-    address: BUSINESS.address.streetAddress
-      ? `${BUSINESS.address.streetAddress}, ${BUSINESS.address.addressLocality}`
-      : `${BUSINESS.address.addressLocality}, Türkiye`,
+    address: BUSINESS.addressDisplay,
     googleMapsUrl: BUSINESS.googleMapsUrl || "",
   });
 
@@ -139,16 +137,16 @@ export default function AdminSettingsPage() {
         .ast__tabs { display: flex; flex-direction: column; gap: 0.2rem; background: var(--color-bg-elevated); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 0.6rem; align-self: start; position: sticky; top: 80px; }
         .ast__tab { display: flex; align-items: center; gap: 0.65rem; padding: 0.65rem 0.85rem; border-radius: var(--radius); background: none; border: none; color: var(--color-text-muted); font-size: 0.85rem; font-weight: 500; font-family: var(--font-body); cursor: pointer; transition: all 0.2s var(--ease); text-align: left; }
         .ast__tab:hover { color: var(--color-text); background: rgba(255,255,255,0.03); }
-        .ast__tab--active { color: var(--color-accent) !important; background: rgba(201,162,39,0.08) !important; }
+        .ast__tab--active { color: var(--color-accent) !important; background: rgba(110,168,230,0.08) !important; }
         .ast__content { background: var(--color-bg-elevated); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.75rem; }
         .ast__section-title { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; margin: 0 0 0.5rem; }
         .ast__section-desc { font-size: 0.8rem; color: var(--color-text-dim); margin: 0 0 1.25rem; line-height: 1.6; }
-        .ast__code { font-size: 0.75rem; color: var(--color-accent); background: rgba(201,162,39,0.1); padding: 0.1rem 0.4rem; border-radius: 4px; }
+        .ast__code { font-size: 0.75rem; color: var(--color-accent); background: rgba(110,168,230,0.1); padding: 0.1rem 0.4rem; border-radius: 4px; }
         .ast__form { display: flex; flex-direction: column; gap: 1.15rem; }
         .ast__field { display: flex; flex-direction: column; gap: 0.35rem; }
         .ast__field > span { font-size: 0.78rem; font-weight: 600; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
         .ast__field input, .ast__field textarea { padding: 0.65rem 0.85rem; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); color: var(--color-text); font-size: 0.88rem; font-family: var(--font-body); outline: none; resize: vertical; transition: border-color 0.2s; }
-        .ast__field input:focus, .ast__field textarea:focus { border-color: rgba(201,162,39,0.4); }
+        .ast__field input:focus, .ast__field textarea:focus { border-color: rgba(110,168,230,0.4); }
         .ast__readonly { opacity: 0.85; cursor: not-allowed; }
         .ast__save-row { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--color-border); display: flex; justify-content: flex-end; }
         .ast__save-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.7rem 1.75rem; background: var(--color-accent); color: var(--color-bg); border: none; border-radius: var(--radius); font-weight: 600; font-size: 0.88rem; font-family: var(--font-body); cursor: pointer; transition: all 0.2s var(--ease); }

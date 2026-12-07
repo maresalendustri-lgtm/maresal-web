@@ -346,7 +346,7 @@ export default function ServiceDrawer({
         .sd__label{font-size:.78rem;font-weight:600;color:var(--color-text-muted);letter-spacing:.02em}
         .sd__input{width:100%;padding:.65rem .85rem;border-radius:10px;border:1px solid var(--color-border);background:var(--color-surface);color:var(--color-text);font-family:var(--font-body);font-size:.88rem;outline:none;transition:border-color .2s,box-shadow .2s}
         .sd__input::placeholder{color:var(--color-text-dim)}
-        .sd__input:focus{border-color:rgba(201,162,39,.4);box-shadow:0 0 0 3px rgba(201,162,39,.08)}
+        .sd__input:focus{border-color:rgba(110,168,230,.4);box-shadow:0 0 0 3px rgba(110,168,230,.08)}
         .sd__input--textarea{resize:vertical;min-height:80px}
         .sd__input--sm{padding:.5rem .7rem;font-size:.82rem;border-radius:8px}
         .sd__input--sm-textarea{min-height:48px;margin-top:.35rem}
@@ -355,7 +355,7 @@ export default function ServiceDrawer({
         /* File upload */
         .sd__file-input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
         .sd__upload-area{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;padding:1.5rem 1rem;border-radius:12px;border:2px dashed var(--color-border);background:rgba(255,255,255,.02);color:var(--color-text-dim);font-size:.85rem;cursor:pointer;transition:border-color .2s,background .2s}
-        .sd__upload-area:hover{border-color:rgba(201,162,39,.4);background:rgba(201,162,39,.04);color:var(--color-text-muted)}
+        .sd__upload-area:hover{border-color:rgba(110,168,230,.4);background:rgba(110,168,230,.04);color:var(--color-text-muted)}
         .sd__upload-area--busy{opacity:.6;pointer-events:none}
         .sd__upload-area--mini{padding:.75rem .5rem;font-size:.78rem;border-radius:10px}
         .sd__upload-hint{font-size:.72rem;color:var(--color-text-dim)}
@@ -373,7 +373,7 @@ export default function ServiceDrawer({
 
         /* Accordion */
         .sd__accordion{display:flex;align-items:center;justify-content:space-between;width:100%;padding:.75rem 1rem;border-radius:10px;border:1px solid var(--color-border);background:rgba(255,255,255,.02);color:var(--color-text);font-family:var(--font-body);font-size:.85rem;font-weight:600;cursor:pointer;transition:border-color .2s,background .2s;margin-top:.25rem}
-        .sd__accordion:hover{border-color:rgba(201,162,39,.3);background:rgba(201,162,39,.04)}
+        .sd__accordion:hover{border-color:rgba(110,168,230,.3);background:rgba(110,168,230,.04)}
         .sd__accordion-icon{color:var(--color-text-dim);transition:transform .2s}
         .sd__accordion-icon--open{transform:rotate(180deg)}
         .sd__accordion-body{display:flex;flex-direction:column;gap:.75rem;padding:.75rem;border:1px solid var(--color-border);border-top:0;border-radius:0 0 10px 10px;background:rgba(0,0,0,.15)}
@@ -383,8 +383,8 @@ export default function ServiceDrawer({
         .sd__grip{color:var(--color-text-dim);flex-shrink:0;cursor:grab}
         .sd__list-remove{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;border:1px solid rgba(239,68,68,.2);background:rgba(239,68,68,.06);color:#f87171;cursor:pointer;flex-shrink:0;transition:background .15s,border-color .15s}
         .sd__list-remove:hover{background:rgba(239,68,68,.15);border-color:rgba(239,68,68,.4)}
-        .sd__list-add{display:flex;align-items:center;gap:.4rem;padding:.5rem .85rem;border-radius:8px;border:1px dashed rgba(201,162,39,.3);background:rgba(201,162,39,.04);color:var(--color-accent);font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font-body);transition:background .15s,border-color .15s}
-        .sd__list-add:hover{background:rgba(201,162,39,.1);border-color:rgba(201,162,39,.5)}
+        .sd__list-add{display:flex;align-items:center;gap:.4rem;padding:.5rem .85rem;border-radius:8px;border:1px dashed rgba(110,168,230,.3);background:rgba(110,168,230,.04);color:var(--color-accent);font-size:.8rem;font-weight:600;cursor:pointer;font-family:var(--font-body);transition:background .15s,border-color .15s}
+        .sd__list-add:hover{background:rgba(110,168,230,.1);border-color:rgba(110,168,230,.5)}
 
         /* Gallery items */
         .sd__gallery-item{display:flex;flex-direction:column;gap:.5rem;padding:.75rem;border-radius:10px;border:1px solid var(--color-border);background:rgba(255,255,255,.02)}
@@ -394,7 +394,7 @@ export default function ServiceDrawer({
         /* Process items */
         .sd__process-item{display:flex;flex-direction:column;gap:0;padding:.75rem;border-radius:10px;border:1px solid var(--color-border);background:rgba(255,255,255,.02)}
         .sd__process-header{display:flex;align-items:center;gap:.5rem}
-        .sd__process-num{font-family:var(--font-display);font-size:.8rem;font-weight:700;color:var(--color-accent);width:28px;height:28px;border-radius:50%;background:rgba(201,162,39,.1);border:1px solid rgba(201,162,39,.25);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+        .sd__process-num{font-family:var(--font-display);font-size:.8rem;font-weight:700;color:var(--color-accent);width:28px;height:28px;border-radius:50%;background:rgba(110,168,230,.1);border:1px solid rgba(110,168,230,.25);display:flex;align-items:center;justify-content:center;flex-shrink:0}
 
         /* Footer */
         .sd__footer{display:flex;gap:.75rem;padding:1.25rem 1.75rem;border-top:1px solid var(--color-border);flex-shrink:0}

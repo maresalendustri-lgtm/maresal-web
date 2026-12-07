@@ -4,36 +4,36 @@ const BLOCKS = [
   {
     href: "/hakkimizda",
     img: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1920&q=85",
-    label: "Hikayemiz",
-    title: "Havacılıkta\nSınır Tanımıyoruz",
-    desc: "2019'dan bu yana savunma, havacılık ve ağır sanayide 6 yılı aşkın deneyim. ISO 9001, 14001 ve 45001 sertifikalı entegre çözüm ortağınız.",
+    label: "Biz Kimiz",
+    title: "Gücü Hassasiyetle\nŞekillendiriyoruz",
+    desc: "Ankara İvedik OSB merkezli Mareşal; savunma ve havacılık sanayiinin ihtiyaç duyduğu yüksek mukavemetli alüminyumu sertifikalı, izlenebilir ve kullanıma hazır ölçülerde tedarik eder.",
     cta: "Hakkımızda →",
     side: "left" as const,
   },
   {
     href: "/hizmetler",
-    img: "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1920&q=85",
-    label: "Uzmanlık",
-    title: "Metal & Alüminyum\nİşleme",
-    desc: "Alüminyum, çelik, titanyum. CNC tornalama, frezeleme, kalite kontrol ve tam dokümantasyon. Tek adreste tam çözüm.",
+    img: "https://images.pexels.com/photos/1145434/pexels-photo-1145434.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    label: "Ne Yapıyoruz",
+    title: "Mühendislik · Alüminyum\nGeri Dönüşüm · Yazılım",
+    desc: "Hassas plaka ve çubuk kesimi, yüzey frezeleme, su jeti, markalama ve paketleme. Malzemeyi yalnızca satmıyor, üretim hattınıza hazır hale getiriyoruz.",
     cta: "Hizmetlere Git →",
     side: "right" as const,
   },
   {
     href: "/galeri",
-    img: "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=1920&q=85",
-    label: "Çalışmalar",
-    title: "Projelerimizden\nGörüntüler",
-    desc: "Üretim tesislerimiz, CNC işleme ve tamamlanan havacılık projelerinden bir seçki.",
+    img: "https://images.pexels.com/photos/1381938/pexels-photo-1381938.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    label: "Galeri",
+    title: "Ürünlerimiz ve\nÇalışmalarımız",
+    desc: "Alüminyum levha, çubuk, boru ve profil stoğumuzdan, kesim ve geri dönüşüm süreçlerimizden görüntüler.",
     cta: "Galeriyi Aç →",
     side: "left" as const,
   },
   {
     href: "/iletisim",
-    img: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1920&q=85",
-    label: "İletişim",
+    img: "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1920&q=85",
+    label: "Teklif Alın",
     title: "Projenizi\nKonuşalım",
-    desc: "Teklif alın, teknik danışmanlık için formu doldurun veya doğrudan bize ulaşın. En kısa sürede yanıt veriyoruz.",
+    desc: "Alaşım, temper, ölçü ve adet bilgisini iletin; stok durumunu ve fiyat teklifini hızla paylaşalım.",
     cta: "İletişime Geç →",
     side: "right" as const,
   },
@@ -92,10 +92,10 @@ export default function HomeBlocks() {
           transition: background 0.5s;
         }
         .hh-block--left .hh-block__overlay {
-          background: linear-gradient(105deg, rgba(8,12,18,0.88) 0%, rgba(8,12,18,0.40) 100%);
+          background: linear-gradient(105deg, rgba(7,16,29,0.88) 0%, rgba(7,16,29,0.40) 100%);
         }
         .hh-block--right .hh-block__overlay {
-          background: linear-gradient(255deg, rgba(8,12,18,0.88) 0%, rgba(8,12,18,0.40) 100%);
+          background: linear-gradient(255deg, rgba(7,16,29,0.88) 0%, rgba(7,16,29,0.40) 100%);
         }
         .hh-block:hover .hh-block__overlay { filter: brightness(0.9); }
         .hh-block__content {

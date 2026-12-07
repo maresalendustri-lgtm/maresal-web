@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getServices } from "@/lib/actions/services";
+import { getUnreadCount } from "@/lib/actions/messages";
 import {
   Wrench,
   Image as ImageIcon,
@@ -13,7 +14,7 @@ import {
 } from "lucide-react";
 
 export default async function AdminDashboard() {
-  const services = await getServices();
+  const [services, unread] = await Promise.all([getServices(), getUnreadCount()]);
   const activeCount = services.filter((s) => s.is_active).length;
   const inactiveCount = services.length - activeCount;
 
@@ -24,7 +25,7 @@ export default async function AdminDashboard() {
         <div>
           <h2 className="adm-dash__welcome">Hoş Geldiniz, Admin</h2>
           <p className="adm-dash__subtitle">
-            Maresal Yönetim Paneli — sitenizin durumunu buradan takip edebilirsiniz.
+            Mareşal Yönetim Paneli — sitenizin durumunu buradan takip edebilirsiniz.
           </p>
         </div>
         <span className="adm-dash__date">
@@ -72,7 +73,7 @@ export default async function AdminDashboard() {
         <div className="adm-dash__links">
           <QuickLink href="/admin/hizmetler" icon={<Wrench size={18} />} label="Hizmetleri Yönet" desc="Hizmet ekle, düzenle, sil" />
           <QuickLink href="/admin/galeri" icon={<ImageIcon size={18} />} label="Galeriyi Yönet" desc="Fotoğraf ve medya yönetimi" />
-          <QuickLink href="/admin/mesajlar" icon={<MessageSquare size={18} />} label="Mesajları Gör" desc="İletişim formu mesajları" badge={3} />
+          <QuickLink href="/admin/mesajlar" icon={<MessageSquare size={18} />} label="Mesajları Gör" desc={unread > 0 ? `${unread} okunmamış mesaj` : "İletişim formu mesajları"} badge={unread || undefined} />
           <QuickLink href="/" icon={<ExternalLink size={18} />} label="Siteyi Görüntüle" desc="Canlı siteyi aç" external />
         </div>
       </div>
@@ -225,8 +226,8 @@ export default async function AdminDashboard() {
           overflow: hidden;
         }
         .quick-link:hover {
-          border-color: rgba(201,162,39,0.25);
-          background: rgba(201,162,39,0.04);
+          border-color: rgba(110,168,230,0.25);
+          background: rgba(110,168,230,0.04);
           transform: translateX(3px);
         }
         .quick-link__icon {
@@ -243,7 +244,7 @@ export default async function AdminDashboard() {
         }
         .quick-link:hover .quick-link__icon {
           background: var(--color-accent-dim);
-          border-color: rgba(201,162,39,0.3);
+          border-color: rgba(110,168,230,0.3);
           color: var(--color-accent);
         }
         .quick-link__text { flex: 1; }
@@ -326,7 +327,7 @@ export default async function AdminDashboard() {
           padding: 0.2rem 0.6rem;
           border-radius: 999px;
           background: var(--color-accent-dim);
-          border: 1px solid rgba(201,162,39,0.2);
+          border: 1px solid rgba(110,168,230,0.2);
         }
         .adm-dash__recent-status {
           font-size: 0.72rem;

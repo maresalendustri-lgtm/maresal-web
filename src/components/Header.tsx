@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BUSINESS } from "@/lib/business";
+import Logo from "@/components/Logo";
 
 const NAV_LINKS = [
   { href: "/", label: "Ana Sayfa" },
@@ -47,9 +48,8 @@ export default function Header() {
     <>
       <header className={`hdr ${scrolled ? "hdr--scrolled" : ""}`}>
         <div className="hdr__inner">
-          <Link href="/" className="hdr__logo">
-            <span className="hdr__logo-text">Maresal</span>
-            <span className="hdr__logo-bar" />
+          <Link href="/" className="hdr__logo" aria-label="Mareşal Endüstri ana sayfa">
+            <Logo size={38} />
           </Link>
 
           <nav className="hdr__nav">
@@ -106,9 +106,8 @@ export default function Header() {
       {/* Mobile drawer */}
       <nav className={`hdr__drawer ${mobileOpen ? "hdr__drawer--open" : ""}`}>
         <div className="hdr__drawer-top">
-          <Link href="/" className="hdr__logo" onClick={close}>
-            <span className="hdr__logo-text">Maresal</span>
-            <span className="hdr__logo-bar" />
+          <Link href="/" className="hdr__logo" onClick={close} aria-label="Mareşal Endüstri ana sayfa">
+            <Logo size={34} />
           </Link>
           <button
             type="button"
@@ -165,17 +164,17 @@ export default function Header() {
           top: 0; left: 0; right: 0;
           z-index: 200;
           padding: 1.1rem 2.5rem;
-          background: rgba(8,12,18,0.55);
+          background: rgba(7,16,29,0.55);
           backdrop-filter: blur(20px);
           -webkit-backdrop-filter: blur(20px);
           border-bottom: 1px solid rgba(255,255,255,0.05);
           transition: background 0.4s var(--ease), padding 0.4s var(--ease), border-color 0.4s;
         }
         .hdr--scrolled {
-          background: rgba(8,12,18,0.92);
+          background: rgba(7,16,29,0.92);
           padding-top: 0.8rem;
           padding-bottom: 0.8rem;
-          border-bottom-color: rgba(201,162,39,0.15);
+          border-bottom-color: rgba(110,168,230,0.15);
           box-shadow: 0 4px 32px rgba(0,0,0,0.4);
         }
         .hdr__inner {
@@ -187,8 +186,8 @@ export default function Header() {
         }
         .hdr__logo {
           display: flex;
-          flex-direction: column;
-          gap: 3px;
+          align-items: center;
+          transition: opacity var(--transition-fast);
           text-decoration: none;
           flex-shrink: 0;
         }
@@ -201,7 +200,7 @@ export default function Header() {
           line-height: 1;
           transition: color var(--transition-fast);
         }
-        .hdr__logo:hover .hdr__logo-text { color: var(--color-accent); }
+        .hdr__logo:hover { opacity: 0.85; }
         .hdr__logo-bar {
           display: block;
           width: 2rem;
@@ -306,7 +305,7 @@ export default function Header() {
           top: 0; right: 0; bottom: 0;
           width: min(340px, 85vw);
           background: var(--color-bg-elevated);
-          border-left: 1px solid rgba(201,162,39,0.1);
+          border-left: 1px solid rgba(110,168,230,0.1);
           z-index: 210;
           display: flex;
           flex-direction: column;
@@ -338,7 +337,7 @@ export default function Header() {
           transition: background 0.2s, color 0.2s;
         }
         .hdr__drawer-close:hover {
-          background: rgba(201,162,39,0.15);
+          background: rgba(110,168,230,0.15);
           color: var(--color-accent);
         }
         .hdr__drawer-links {
@@ -369,7 +368,7 @@ export default function Header() {
         }
         .hdr__drawer-link--active {
           color: var(--color-accent);
-          background: rgba(201,162,39,0.06);
+          background: rgba(110,168,230,0.06);
         }
         .hdr__drawer-link:hover { color: var(--color-text); }
         .hdr__drawer-footer {
@@ -383,7 +382,7 @@ export default function Header() {
           width: 100%;
           padding: 0.9rem 1.5rem;
           background: var(--grad-accent);
-          color: #080c12;
+          color: #07101d;
           font-weight: 700;
           font-size: 0.95rem;
           border-radius: 999px;

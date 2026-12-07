@@ -15,7 +15,7 @@ export async function generateMetadata({
   if (!service) return { title: "Hizmet Bulunamadı" };
 
   return {
-    title: `${service.title} — Sunum | Maresal`,
+    title: `${service.title} — Sunum`,
     description: `${service.title} hizmet sunumu. ${service.description}`,
     robots: { index: false, follow: false },
   };

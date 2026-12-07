@@ -1,6 +1,7 @@
 "use server";
 
 import { createAdminSupabase } from "@/lib/supabase/admin";
+import { requireAdmin } from "@/lib/auth";
 
 const BUCKET = "services";
 
@@ -16,6 +17,7 @@ async function ensureBucket(supabase: NonNullable<ReturnType<typeof createAdminS
 }
 
 export async function uploadServiceImage(formData: FormData): Promise<string> {
+  await requireAdmin();
   const file = formData.get("file") as File | null;
   if (!file || file.size === 0) {
     throw new Error("Dosya seçilmedi.");
@@ -58,6 +60,7 @@ export async function uploadServiceImage(formData: FormData): Promise<string> {
 }
 
 export async function deleteServiceImage(url: string): Promise<void> {
+  await requireAdmin();
   const supabase = createAdminSupabase();
   if (!supabase) return;
 

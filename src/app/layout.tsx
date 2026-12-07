@@ -1,32 +1,34 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import { Inter, Montserrat } from "next/font/google";
 import "./globals.css";
 import { BUSINESS } from "@/lib/business";
 
 const inter = Inter({
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   variable: "--font-body",
 });
 
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-display",
+const montserrat = Montserrat({
+  subsets: ["latin", "latin-ext"],
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-brand",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS.url),
   title: {
-    default: "Mareşal | Havacılık & Metal İşleme",
-    template: "%s | Mareşal",
+    default: "Mareşal Endüstri | Mühendislik · Alüminyum · Geri Dönüşüm · Yazılım",
+    template: "%s | Mareşal Endüstri",
   },
   description:
-    "ISO 9001, 14001 ve 45001 sertifikalı havacılık ve savunma sanayi için alüminyum, titanyum ve çelik işleme hizmetleri. Mareşal Mühendislik Danışmanlık Yazılım İthalat Ve İhracat Sanayi Ticaret Limited Şirketi.",
+    "Mareşal Endüstri: savunma ve havacılık sanayii için sertifikalı alüminyum levha, çubuk, boru ve profil tedariki, hassas kesim, mühendislik, metal geri dönüşüm ve yazılım çözümleri. Ankara İvedik OSB.",
   openGraph: {
     type: "website",
     locale: "tr_TR",
     url: BUSINESS.url,
-    siteName: BUSINESS.name,
+    siteName: "Mareşal Endüstri",
   },
+  twitter: { card: "summary_large_image" },
   robots: {
     index: true,
     follow: true,
@@ -51,7 +53,7 @@ function LocalBusinessJsonLd() {
     url: BUSINESS.url,
     logo: `${BUSINESS.url}/logo.png`,
     description:
-      "Savunma, havacılık ve ağır sanayi sektörlerinde mühendislik çözümleri, sertifikalı alüminyum tedariki ve sürdürülebilir geri dönüşüm hizmetleri.",
+      "Savunma ve havacılık sanayii için sertifikalı alüminyum tedariki ve hassas kesim, mühendislik, metal geri dönüşüm ve yazılım çözümleri.",
     email: BUSINESS.email,
     telephone: BUSINESS.phone,
     ...(hasAddress && {
@@ -83,7 +85,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="tr" className={`${inter.variable} ${playfair.variable}`}>
+    <html lang="tr" className={`${inter.variable} ${montserrat.variable}`}>
       <body className="antialiased">
         <LocalBusinessJsonLd />
         {children}
