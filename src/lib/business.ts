@@ -4,7 +4,7 @@
  *
  * Google Business setup:
  * 1. Go to https://business.google.com and add/claim your business
- * 2. Add your website URL (maresal.com.tr)
+ * 2. Add your website URL (maresalendustri.com)
  * 3. Get verification code: Business Profile → Business info → Website → Verify
  * 4. Add NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION to .env.local
  * 5. Copy your Google Maps URL and add NEXT_PUBLIC_GOOGLE_MAPS_URL to .env.local
@@ -17,9 +17,9 @@ export const BUSINESS = {
   legalName:
     "Mareşal Mühendislik Danışmanlık Yazılım İthalat Ve İhracat Sanayi Ticaret Limited Şirketi",
   /** Website URL */
-  url: "https://maresal.com.tr",
+  url: "https://maresalendustri.com",
   /** Primary email */
-  email: "info@maresal.com.tr",
+  email: "info@maresalendustri.com",
   /** Primary phone (E.164 format for tel: links) */
   phone: "+90 312 000 00 00",
   /** Display phone */

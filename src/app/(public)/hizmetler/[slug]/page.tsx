@@ -58,19 +58,19 @@ export default async function ServiceDetailPage({
     provider: {
       "@type": "Organization",
       name: "Maresal Havacılık & Metal",
-      url: "https://maresal.com.tr",
+      url: "https://maresalendustri.com",
     },
     ...(service.hero_image ? { image: service.hero_image } : {}),
-    url: `https://maresal.com.tr/hizmetler/${service.slug}`,
+    url: `https://maresalendustri.com/hizmetler/${service.slug}`,
   };
 
   const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Ana Sayfa", item: "https://maresal.com.tr" },
-      { "@type": "ListItem", position: 2, name: "Hizmetler", item: "https://maresal.com.tr/hizmetler" },
-      { "@type": "ListItem", position: 3, name: service.title, item: `https://maresal.com.tr/hizmetler/${service.slug}` },
+      { "@type": "ListItem", position: 1, name: "Ana Sayfa", item: "https://maresalendustri.com" },
+      { "@type": "ListItem", position: 2, name: "Hizmetler", item: "https://maresalendustri.com/hizmetler" },
+      { "@type": "ListItem", position: 3, name: service.title, item: `https://maresalendustri.com/hizmetler/${service.slug}` },
     ],
   };
 

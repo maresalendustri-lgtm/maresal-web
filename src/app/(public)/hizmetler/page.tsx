@@ -58,7 +58,7 @@ export default async function ServicesPage() {
         "@type": "Service",
         name: svc.title,
         description: svc.description,
-        url: `https://maresal.com.tr/hizmetler/${svc.slug}`,
+        url: `https://maresalendustri.com/hizmetler/${svc.slug}`,
         ...(svc.image ? { image: svc.image } : {}),
       },
     })),

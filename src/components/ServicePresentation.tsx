@@ -250,11 +250,11 @@ export default function ServicePresentation({ service }: { service: Service }) {
               <h2 className="sp-close__title">İş Birliğine Hazırız</h2>
               <p className="sp-close__desc">Teknik gereksinimlerinizi paylaşın — uzman ekibimiz size özel çözüm sunacaktır.</p>
               <div className="sp-close__info">
-                <span>info@maresal.com.tr</span>
+                <span>info@maresalendustri.com</span>
                 <span className="sp-close__dot" />
                 <span>+90 312 000 00 00</span>
                 <span className="sp-close__dot" />
-                <span>maresal.com.tr</span>
+                <span>maresalendustri.com</span>
               </div>
             </div>
           </div>
