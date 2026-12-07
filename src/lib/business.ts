@@ -12,10 +12,7 @@
  */
 export const BUSINESS = {
   /** Display name */
-  name: "Mareşal",
-  /** Full legal company name (matches Google Business) */
-  legalName:
-    "Mareşal Mühendislik Danışmanlık Yazılım İthalat Ve İhracat Sanayi Ticaret Limited Şirketi",
+  name: "Mareşal Endüstri",
   /** Website URL */
   url: "https://maresalendustri.com",
   /** Primary email */

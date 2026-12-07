@@ -48,8 +48,7 @@ function LocalBusinessJsonLd() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${BUSINESS.url}/#organization`,
-    name: BUSINESS.legalName,
-    alternateName: BUSINESS.name,
+    name: BUSINESS.name,
     url: BUSINESS.url,
     logo: `${BUSINESS.url}/logo.png`,
     description:

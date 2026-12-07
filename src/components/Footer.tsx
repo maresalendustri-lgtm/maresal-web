@@ -81,7 +81,6 @@ export default function Footer() {
 
       <div className="ft__bottom">
         <p className="ft__copy">© {year} {BUSINESS.name}. Tüm hakları saklıdır.</p>
-        <p className="ft__sub">{BUSINESS.legalName}</p>
       </div>
 
       <style>{`

@@ -26,8 +26,7 @@ export default async function AboutPage() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${BUSINESS.url}/#organization`,
-    name: BUSINESS.legalName,
-    alternateName: BUSINESS.name,
+    name: BUSINESS.name,
     description: about.company_description,
     url: BUSINESS.url,
     
