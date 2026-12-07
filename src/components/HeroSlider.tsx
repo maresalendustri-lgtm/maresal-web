@@ -34,15 +34,6 @@ const SLIDES = [
     subtitle:
       "Alüminyum ve metal hurdanın toplanması, ayrıştırılması ve geri kazanımıyla sürdürülebilir üretime katkı.",
   },
-  {
-    id: 4,
-    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1920&q=85",
-    tag: "Yazılım",
-    title: "Endüstri İçin",
-    titleAccent: "Akıllı Yazılım",
-    subtitle:
-      "Stok, sipariş ve üretim takibini dijitalleştiren, işletmenize özel yazılım çözümleri geliştiriyoruz.",
-  },
 ];
 
 const AUTOPLAY_MS = 6000;

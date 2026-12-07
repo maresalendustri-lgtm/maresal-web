@@ -10,11 +10,11 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: "Hizmetlerimiz",
   description:
-    "Sertifikalı alüminyum tedariki ve hassas kesim, mühendislik ve danışmanlık, metal geri dönüşüm ve endüstriyel yazılım hizmetleri. Ankara İvedik OSB.",
+    "Sertifikalı alüminyum tedariki ve hassas kesim, mühendislik ve danışmanlık ile metal geri dönüşüm hizmetleri. Ankara İvedik OSB.",
   openGraph: {
     title: "Hizmetlerimiz | Mareşal Endüstri",
     description:
-      "Mühendislik, alüminyum, geri dönüşüm ve yazılım: savunma ve havacılık sanayii için uçtan uca çözümler.",
+      "Mühendislik, alüminyum ve geri dönüşüm: savunma ve havacılık sanayii için uçtan uca çözümler.",
     type: "website",
   },
 };
@@ -49,7 +49,7 @@ export default async function ServicesPage() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Mareşal Endüstri Hizmetleri",
-    description: "Mühendislik, alüminyum tedariki ve kesim, geri dönüşüm ve yazılım hizmetleri",
+    description: "Mühendislik, alüminyum tedariki ve kesim ile geri dönüşüm hizmetleri",
     numberOfItems: allServices.length,
     itemListElement: allServices.map((svc, i) => ({
       "@type": "ListItem",
@@ -93,7 +93,7 @@ export default async function ServicesPage() {
             <span className="sv-hero__title--gold">Uçtan Uca Çözümler</span>
           </h1>
           <p className="sv-hero__subtitle">
-            Mühendislik, alüminyum tedariki ve hassas kesim, metal geri dönüşüm ve yazılım: savunma ve havacılık sanayiine güçlü malzeme, güvenilir ortaklık.
+            Mühendislik, alüminyum tedariki ve hassas kesim, metal geri dönüşüm: savunma ve havacılık sanayiine güçlü malzeme, güvenilir ortaklık.
           </p>
         </div>
       </section>

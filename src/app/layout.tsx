@@ -17,11 +17,11 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS.url),
   title: {
-    default: "Mareşal Endüstri | Mühendislik · Alüminyum · Geri Dönüşüm · Yazılım",
+    default: "Mareşal Endüstri | Mühendislik · Alüminyum · Geri Dönüşüm",
     template: "%s | Mareşal Endüstri",
   },
   description:
-    "Mareşal Endüstri: savunma ve havacılık sanayii için sertifikalı alüminyum levha, çubuk, boru ve profil tedariki, hassas kesim, mühendislik, metal geri dönüşüm ve yazılım çözümleri. Ankara İvedik OSB.",
+    "Mareşal Endüstri: savunma ve havacılık sanayii için sertifikalı alüminyum levha, çubuk, boru ve profil tedariki, hassas kesim, mühendislik ve metal geri dönüşüm çözümleri. Ankara İvedik OSB.",
   openGraph: {
     type: "website",
     locale: "tr_TR",
@@ -53,7 +53,7 @@ function LocalBusinessJsonLd() {
     url: BUSINESS.url,
     logo: `${BUSINESS.url}/logo.png`,
     description:
-      "Savunma ve havacılık sanayii için sertifikalı alüminyum tedariki ve hassas kesim, mühendislik, metal geri dönüşüm ve yazılım çözümleri.",
+      "Savunma ve havacılık sanayii için sertifikalı alüminyum tedariki ve hassas kesim, mühendislik ve metal geri dönüşüm çözümleri.",
     email: BUSINESS.email,
     telephone: BUSINESS.phone,
     ...(hasAddress && {

@@ -14,7 +14,7 @@ const BLOCKS = [
     href: "/hizmetler",
     img: "https://images.pexels.com/photos/1145434/pexels-photo-1145434.jpeg?auto=compress&cs=tinysrgb&w=1920",
     label: "Ne Yapıyoruz",
-    title: "Mühendislik · Alüminyum\nGeri Dönüşüm · Yazılım",
+    title: "Mühendislik · Alüminyum\nGeri Dönüşüm",
     desc: "Hassas plaka ve çubuk kesimi, yüzey frezeleme, su jeti, markalama ve paketleme. Malzemeyi yalnızca satmıyor, üretim hattınıza hazır hale getiriyoruz.",
     cta: "Hizmetlere Git →",
     side: "right" as const,

@@ -17,16 +17,16 @@ const DEFAULT_MILESTONES = [
 const DEFAULT_CONTENT: AboutContent = {
   hero_title: "Gücü Hassasiyetle Şekillendiriyoruz",
   hero_subtitle:
-    "Mühendislik, alüminyum, geri dönüşüm ve yazılım alanlarında savunma ve havacılık sanayiine güçlü malzeme, güvenilir ortaklık.",
+    "Mühendislik, alüminyum ve geri dönüşüm alanlarında savunma ve havacılık sanayiine güçlü malzeme, güvenilir ortaklık.",
   hero_image: "https://images.pexels.com/photos/1381938/pexels-photo-1381938.jpeg?auto=compress&cs=tinysrgb&w=1920",
   company_description:
-    "Mareşal Endüstri; savunma ve havacılık sanayiinin ihtiyaç duyduğu yüksek mukavemetli alüminyum alaşımlarını sertifikalı, izlenebilir ve kullanıma hazır ölçülerde tedarik etmek amacıyla kurulmuş bir alüminyum servis merkezi ve mühendislik şirketidir. Levha, çubuk, boru ve profil ürünlerini hassas kesim hizmetleriyle birleştirerek müşterilerimizin tedarik süresini kısaltıyor, malzeme firesini ve stok maliyetini azaltıyoruz. Ankara İvedik OSB'deki depomuzdan, savunma projelerinin gerektirdiği disiplinle çalışıyor; mühendislik danışmanlığı, metal geri dönüşüm ve endüstriyel yazılım çözümleriyle müşterilerimize uçtan uca destek veriyoruz.",
+    "Mareşal Endüstri; savunma ve havacılık sanayiinin ihtiyaç duyduğu yüksek mukavemetli alüminyum alaşımlarını sertifikalı, izlenebilir ve kullanıma hazır ölçülerde tedarik etmek amacıyla kurulmuş bir alüminyum servis merkezi ve mühendislik şirketidir. Levha, çubuk, boru ve profil ürünlerini hassas kesim hizmetleriyle birleştirerek müşterilerimizin tedarik süresini kısaltıyor, malzeme firesini ve stok maliyetini azaltıyoruz. Ankara İvedik OSB'deki depomuzdan, savunma projelerinin gerektirdiği disiplinle çalışıyor; mühendislik danışmanlığı ve metal geri dönüşüm çözümleriyle müşterilerimize uçtan uca destek veriyoruz.",
   mission:
-    "Savunma ve havacılık sanayiine doğru alaşımı, doğru temperde ve doğru ölçüde; sertifikalı, izlenebilir ve zamanında ulaştırmak. Mühendislik bilgimiz, geri dönüşüm ve yazılım yetkinliklerimizle müşterilerimizin üretim süreçlerini kısaltmak ve maliyetlerini düşürmek.",
+    "Savunma ve havacılık sanayiine doğru alaşımı, doğru temperde ve doğru ölçüde; sertifikalı, izlenebilir ve zamanında ulaştırmak. Mühendislik bilgimiz ve geri dönüşüm yetkinliğimizle müşterilerimizin üretim süreçlerini kısaltmak ve maliyetlerini düşürmek.",
   vision:
-    "Türkiye'nin savunma ve havacılık sanayiinde malzeme ve mühendislik denince ilk akla gelen, sürdürülebilir ve dijital çözümler sunan güvenilir çözüm ortağı olmak.",
+    "Türkiye'nin savunma ve havacılık sanayiinde malzeme ve mühendislik denince ilk akla gelen, sürdürülebilir çözümler sunan güvenilir çözüm ortağı olmak.",
   stats: [
-    { label: "İş Kolu", value: "4" },
+    { label: "İş Kolu", value: "3" },
     { label: "Alaşım Türü", value: "7" },
     { label: "mm'ye Kadar Çubuk Çapı", value: "Ø 500" },
     { label: "mm'ye Kadar Plaka", value: "200" },
@@ -53,8 +53,8 @@ const DEFAULT_CONTENT: AboutContent = {
       description: "Alüminyum ve metal hurdanın geri kazanımıyla kaynakları ekonomiye yeniden kazandırıyoruz.",
     },
     {
-      title: "Dijital Çözümler",
-      description: "Stok, sipariş ve üretim takibini kolaylaştıran, işletmeye özel yazılımlar geliştiriyoruz.",
+      title: "Zamanında Teslimat",
+      description: "Ankara deposundan korumalı ambalajla, planlı ve zamanında sevkiyat yapıyoruz.",
     },
   ],
   milestones: DEFAULT_MILESTONES,

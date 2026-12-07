@@ -24,7 +24,7 @@ export default function Footer() {
           <p className="ft__tagline">{BUSINESS.lines.join(" · ")}</p>
           <p className="ft__desc">
             Savunma ve havacılık sanayii için sertifikalı alüminyum, hassas kesim,
-            mühendislik, geri dönüşüm ve yazılım çözümleri. Güçlü malzeme, güvenilir ortak.
+            mühendislik ve geri dönüşüm çözümleri. Güçlü malzeme, güvenilir ortak.
           </p>
         </div>
 

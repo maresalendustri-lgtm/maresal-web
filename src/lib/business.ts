@@ -23,7 +23,7 @@ export const BUSINESS = {
   /** Short tagline shown under the logo */
   tagline: "Endüstri",
   /** Business lines (same as the business card) */
-  lines: ["Mühendislik", "Alüminyum", "Geri Dönüşüm", "Yazılım"],
+  lines: ["Mühendislik", "Alüminyum", "Geri Dönüşüm"],
   /** Primary phone (E.164 format for tel: links) */
   phone: "+905075987993",
   /** Display phone */

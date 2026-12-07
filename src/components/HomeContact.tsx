@@ -14,7 +14,6 @@ const SUBJECTS = [
   "Hassas kesim hizmeti",
   "Mühendislik ve danışmanlık",
   "Metal geri dönüşüm",
-  "Yazılım çözümleri",
   "Diğer",
 ];
 

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const STATS = [
-  { value: "4", label: "İş Kolu" },
+  { value: "3", label: "İş Kolu" },
   { value: "7", label: "Alaşım Türü" },
   { value: "Ø 500", label: "mm'ye Kadar Çubuk" },
   { value: "3.1", label: "EN 10204 Sertifika" },
